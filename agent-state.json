@@ -1,6 +1,76 @@
 {
-  "cipher_cursor": 14,
+  "cipher_cursor": 11,
   "cipher_log": [
+    {
+      "at": "2026-11-30T01:43:06.045Z",
+      "result": "HEALTH WARN",
+      "skipped": "some closes have no venue fill yet (retrying; not counted until found)"
+    },
+    {
+      "at": "2026-11-30T01:43:04.376Z",
+      "result": "FILL LOOKUP EMPTY",
+      "skipped": "1 of 1 closed position(s) had no closing fill at the venue yet — retried next run, NOT graded from the price range: ATOM long (try 6/8). Venue answers: /exchange/order/v2/tradingList → http 503 code 10500 {\"msg\":\"please try again later! Unable to find instance for phemex-user\",\"code\":10500} ;; (retry) /exchange/order/v2/tradingList → http 503 code 10500 {\"msg\":\"please try again later! Unable to find instance for phemex-user\",\"code\":10500} ;; /api-data/g-futures/trades → http 503 code 10500 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500} ;; (retry) /api-data/g-futures/trades → http 503 code 10500 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500}"
+    },
+    {
+      "at": "2026-11-30T01:42:55.119Z",
+      "coin": "APT",
+      "dir": "short",
+      "book": "fast",
+      "result": "RE-PLANNED",
+      "skipped": "its plan (entry 0.377800, stop 0.423018) was 12.1R from the venue's average entry 0.925360 — written for a different fill. Replaced a swing10 stop 0.423018 and target 0.276060 from today's daily structure at 0.377800 (venue average entry 0.925360), fast book. Not counted in the strategy's stats. The stop sweep below attaches it."
+    },
+    {
+      "at": "2026-11-30T01:42:37.715Z",
+      "coin": "SUI",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-11-30T01:42:37.576Z",
+      "coin": "TRX",
+      "dir": "long",
+      "skipped": "signal too weak — greendot on 4H (quality 4.5 < 5)"
+    },
+    {
+      "at": "2026-11-30T01:42:36.652Z",
+      "coin": "APT",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-11-30T01:42:36.107Z",
+      "coin": "AAVE",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-11-30T01:42:35.928Z",
+      "coin": "AVAX",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-11-30T01:42:35.558Z",
+      "coin": "DOT",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-11-30T01:42:35.268Z",
+      "coin": "LTC",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
+    },
     {
       "at": "2026-11-30T01:28:05.688Z",
       "result": "HEALTH WARN",
@@ -2348,107 +2418,19 @@
       "book": "fast",
       "score": 6,
       "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
-    },
-    {
-      "at": "2026-11-29T21:57:37.874Z",
-      "coin": "ARB",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-11-29T21:57:37.742Z",
-      "coin": "FIL",
-      "dir": "long",
-      "book": "fast",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
-    },
-    {
-      "at": "2026-11-29T21:57:37.614Z",
-      "coin": "LTC",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
-    },
-    {
-      "at": "2026-11-29T21:57:37.485Z",
-      "coin": "DOT",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-11-29T21:57:37.197Z",
-      "coin": "ADA",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-11-29T21:43:00.889Z",
-      "coin": "APT",
-      "dir": "short",
-      "book": "fast",
-      "result": "RE-PLANNED",
-      "skipped": "its plan (entry 0.377800, stop 0.446813) was 7.9R from the venue's average entry 0.925360 — written for a different fill. Replaced a swing10 stop 0.446813 and target 0.222520 from today's daily structure at 0.377800 (venue average entry 0.925360), fast book. Not counted in the strategy's stats. The stop sweep below attaches it."
-    },
-    {
-      "at": "2026-11-29T21:42:41.092Z",
-      "coin": "LINK",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-11-29T21:42:40.903Z",
-      "coin": "SUI",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-11-29T21:42:40.776Z",
-      "coin": "TRX",
-      "dir": "long",
-      "book": "fast",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
-    },
-    {
-      "at": "2026-11-29T21:42:40.643Z",
-      "coin": "OP",
-      "dir": "short",
-      "entry": 0.07108,
-      "sl": 0.07339482334398822,
-      "tp1": 0.06876517665601178,
-      "tp2": 0.0658716474760265,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "none",
-      "zone": null,
-      "result": "SKIPPED (venue)",
-      "skipped": "OPUSDT is benched — the venue has this symbol switched off (TE_SEQ_TURN_OFF). Refused 27×; trying again in 26h.",
-      "rejection": {
-        "label": "the venue has this symbol switched off (TE_SEQ_TURN_OFF)",
-        "klass": "execution_artifact",
-        "cause": "venue",
-        "code": "20005"
-      },
-      "countsForStats": false
     }
   ],
   "cipher_fired": {
     "ATOM|long|2026-11-30": 1795997554801
   },
   "cipher_heartbeat": {
-    "at": "2026-11-30T01:28:05.698Z",
+    "at": "2026-11-30T01:43:06.054Z",
     "scanned": 20,
-    "candidates": 4,
+    "candidates": 6,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 60393
+    "ms": 61245
   },
   "cipher_attempts": {
     "ATOM|long|2026-11-30": 1
@@ -42324,7 +42306,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796002076176,
+        "at": 1796002976053,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -42332,7 +42314,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "AVAX|long": {
       "coin": "AVAX",
@@ -42349,7 +42331,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "APT|short": {
       "coin": "APT",
@@ -42363,8 +42345,8 @@
       },
       "since": 1788435411143,
       "avgEntry": 0.925359566,
-      "adopted": 1796002075321,
-      "lastSeen": 1796002084143
+      "adopted": 1796002975119,
+      "lastSeen": 1796002984387
     },
     "LTC|short": {
       "coin": "LTC",
@@ -42379,7 +42361,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "FIL|long": {
       "coin": "FIL",
@@ -42396,7 +42378,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "ETH|long": {
       "coin": "ETH",
@@ -42413,7 +42395,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "BNB|long": {
       "coin": "BNB",
@@ -42430,7 +42412,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     },
     "LINK|long": {
       "coin": "LINK",
@@ -42445,7 +42427,7 @@
       "since": 1795398215480,
       "avgEntry": 8.912,
       "adopted": 1795398215715,
-      "lastSeen": 1796002084143
+      "lastSeen": 1796002984387
     }
   },
   "cipher_books": {
@@ -42524,7 +42506,7 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796002084602
+      "checkedAt": 1796002984956
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
@@ -42535,10 +42517,10 @@
         "cash": 33291.41056289969,
         "trips": 2869,
         "sells": 2870,
-        "lastT": 1796001900000,
+        "lastT": 1796002800000,
         "startUnits": 1,
-        "unitsNow": 0.55431731,
-        "gainPct": -44.57,
+        "unitsNow": 0.55569502,
+        "gainPct": -44.43,
         "holding": false
       },
       "15m": {
@@ -42546,7 +42528,7 @@
         "cash": 0,
         "trips": 1017,
         "sells": 1017,
-        "lastT": 1796000400000,
+        "lastT": 1796001300000,
         "startUnits": 1,
         "unitsNow": 0.86265382,
         "gainPct": -13.73,
@@ -42557,7 +42539,7 @@
         "cash": 0,
         "trips": 528,
         "sells": 528,
-        "lastT": 1795998600000,
+        "lastT": 1796000400000,
         "startUnits": 1,
         "unitsNow": 0.86298463,
         "gainPct": -13.7,
@@ -57974,7 +57956,7 @@
         "clOrdID": "cipherTarget1793048578269",
         "at": 1793048578497,
         "source": "placed",
-        "checkedAt": 1795999383046
+        "checkedAt": 1796002981017
       },
       "history": [
         {
@@ -58101,7 +58083,7 @@
         "clOrdID": "cipherStop1795306254655",
         "at": 1795306255051,
         "source": "placed",
-        "checkedAt": 1795999383417
+        "checkedAt": 1796002981232
       }
     },
     "LTC|short": {
@@ -58115,7 +58097,7 @@
         "clOrdID": "cipherStop1793048579453",
         "at": 1793048579673,
         "source": "placed",
-        "checkedAt": 1795999383615
+        "checkedAt": 1796002981449
       },
       "target": {
         "px": 50.768064037334334,
@@ -58161,7 +58143,7 @@
         "clOrdID": "cipherTarget1793137990273",
         "at": 1793137990718,
         "source": "placed",
-        "checkedAt": 1795999382848
+        "checkedAt": 1796002980801
       }
     },
     "ETH|long": {
@@ -58371,16 +58353,16 @@
     }
   },
   "cipher_protect_check": {
-    "at": "2026-11-30T01:28:01.303Z",
+    "at": "2026-11-30T01:43:01.449Z",
     "checks": [
-      "ETH|long stop: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
-      "ETH|long target: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
-      "BNB|long stop: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
-      "BNB|long target: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})"
+      "SOL|long target: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
+      "APT|short target: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
+      "APT|short stop: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})",
+      "LTC|short stop: unreadable (http 503 {\"msg\":\"please try again later! Unable to find instance for phemex-api-data-app\",\"code\":10500})"
     ]
   },
   "cipher_health": {
-    "at": "2026-11-30T01:28:05.672Z",
+    "at": "2026-11-30T01:43:06.035Z",
     "status": "WARN",
     "mode": "armed",
     "positions": 8,
@@ -58420,7 +58402,7 @@
         "gradedOn": "reference"
       },
       "reg": null,
-      "tries": 5,
+      "tries": 6,
       "firstAt": 1795998481988
     }
   ],
