@@ -1,6 +1,90 @@
 {
-  "cipher_cursor": 4,
+  "cipher_cursor": 0,
   "cipher_log": [
+    {
+      "at": "2026-12-03T19:30:06.342Z",
+      "result": "HEALTH WARN",
+      "skipped": "some closes have no venue fill yet (retrying; not counted until found)"
+    },
+    {
+      "at": "2026-12-03T19:30:04.384Z",
+      "result": "FILL LOOKUP EMPTY",
+      "skipped": "1 of 1 closed position(s) had no closing fill at the venue yet — retried next run, NOT graded from the price range: APT short (try 5/8). Venue answers: /exchange/order/v2/tradingList → http 200 code 0, 200 row(s), 200 for APTUSDT; first row {\"createdAt\":1796284800026,\"symbol\":\"APTUSDT\",\"currency\":\"USDT\",\"action\":13,\"tradeType\":4,\"execQtyRq\":\"507\",\"execPriceRp\":\"0.3886\",\"side\":2,\"orderQtyRq\":\"0\",\"priceRp\":\"0\",\"execValueRv\":\"197.0202\",\"feeRateRr\":\"-0.0001\",\"execFeeRv\":\"-0.01970202\",\"ordType\":0,\"exe ;; /api-data/g-futures/trades → http 200 code 0, 98 row(s), 98 for APTUSDT; first row {\"transactTimeNs\":1796284800026334000,\"symbol\":\"APTUSDT\",\"currency\":\"USDT\",\"action\":\"SettleFundingFee\",\"posSide\":\"Short\",\"side\":\"Sell\",\"tradeType\":\"Funding\",\"execQtyRq\":\"507\",\"execPriceRp\":\"0.3886\",\"orderQtyRq\":\"0\",\"priceRp\":\"0\",\"execValueRv\":\"197.0202\",\"feeRa ;; "
+    },
+    {
+      "at": "2026-12-03T19:29:38.358Z",
+      "coin": "INJ",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:38.184Z",
+      "coin": "DOT",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-12-03T19:29:38.037Z",
+      "coin": "AAVE",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-12-03T19:29:37.867Z",
+      "coin": "AVAX",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:37.600Z",
+      "coin": "BCH",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:37.388Z",
+      "coin": "LINK",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:37.053Z",
+      "coin": "TRX",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:36.915Z",
+      "coin": "LTC",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
+    },
+    {
+      "at": "2026-12-03T19:29:36.432Z",
+      "coin": "SUI",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-12-03T19:29:36.213Z",
+      "coin": "UNI",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T19:29:35.932Z",
+      "coin": "NEAR",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
+    },
     {
       "at": "2026-12-03T19:15:08.849Z",
       "result": "HEALTH WARN",
@@ -2244,115 +2328,17 @@
       "book": "fast",
       "result": "RE-PLANNED",
       "skipped": "its plan (entry 0.381200, stop 0.421529) was 13.5R from the venue's average entry 0.925360 — written for a different fill. Replaced a swing10 stop 0.421529 and target 0.290460 from today's daily structure at 0.381200 (venue average entry 0.925360), fast book. Not counted in the strategy's stats. The stop sweep below attaches it."
-    },
-    {
-      "at": "2026-12-02T17:09:32.008Z",
-      "coin": "INJ",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:31.784Z",
-      "coin": "DOT",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T17:09:30.743Z",
-      "coin": "BCH",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:30.294Z",
-      "coin": "FIL",
-      "dir": "short",
-      "book": "fast",
-      "score": 6,
-      "skipped": "REFUSED — would open a short against an existing long on FIL in the fast book. This bot does not hedge within a book."
-    },
-    {
-      "at": "2026-12-02T17:09:29.882Z",
-      "coin": "SUI",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T17:09:29.603Z",
-      "coin": "UNI",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:29.390Z",
-      "coin": "TRX",
-      "dir": "short",
-      "entry": 0.29143,
-      "sl": 0.2926597211515274,
-      "tp1": 0.29020027884847266,
-      "tp2": 0.28866312740906347,
-      "score": 6,
-      "stopKind": "FVG",
-      "trend": "none",
-      "zone": {
-        "src": "FVG",
-        "top": 0.2925,
-        "bottom": 0.29249,
-        "awayPct": 0.36
-      },
-      "skipped": "REFUSED — stop only 0.42% from entry — below the 2.2% floor, costs would eat 52% of the risk"
-    },
-    {
-      "at": "2026-12-02T17:09:29.165Z",
-      "coin": "LTC",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
-    },
-    {
-      "at": "2026-12-02T17:09:28.846Z",
-      "coin": "BNB",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:28.156Z",
-      "coin": "XRP",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:27.890Z",
-      "coin": "SOL",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:27.460Z",
-      "coin": "BTC",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T17:09:22.297Z",
-      "result": "EXPIRE FAILED",
-      "skipped": "2 order(s) past the 8h expiry did not cancel: ATOM long (66h), ATOM long (65h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
     }
   ],
   "cipher_fired": {},
   "cipher_heartbeat": {
-    "at": "2026-12-03T19:15:08.858Z",
+    "at": "2026-12-03T19:30:06.349Z",
     "scanned": 20,
-    "candidates": 5,
+    "candidates": 4,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 52512
+    "ms": 49740
   },
   "cipher_attempts": {},
   "cipher_shadow": {
@@ -42740,7 +42726,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796325294917,
+        "at": 1796326194073,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -42748,7 +42734,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     },
     "LTC|short": {
       "coin": "LTC",
@@ -42763,7 +42749,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     },
     "ETH|long": {
       "coin": "ETH",
@@ -42780,7 +42766,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     },
     "BNB|long": {
       "coin": "BNB",
@@ -42797,7 +42783,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     },
     "LINK|long": {
       "coin": "LINK",
@@ -42812,7 +42798,7 @@
       "since": 1795398215480,
       "avgEntry": 8.912,
       "adopted": 1795398215715,
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     },
     "ATOM|long": {
       "coin": "ATOM",
@@ -42827,7 +42813,7 @@
       "since": 1796322608451,
       "avgEntry": 1.176739421,
       "adopted": 1796322608616,
-      "lastSeen": 1796325306761
+      "lastSeen": 1796326204392
     }
   },
   "cipher_books": {
@@ -42879,7 +42865,7 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796325307539
+      "checkedAt": 1796326204997
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
@@ -42890,10 +42876,10 @@
         "cash": 30166.92316540782,
         "trips": 2971,
         "sells": 2972,
-        "lastT": 1796325300000,
+        "lastT": 1796326200000,
         "startUnits": 1,
-        "unitsNow": 0.58359995,
-        "gainPct": -41.64,
+        "unitsNow": 0.58623335,
+        "gainPct": -41.38,
         "holding": false
       },
       "15m": {
@@ -42901,10 +42887,10 @@
         "cash": 50470.13864860635,
         "trips": 1048,
         "sells": 1049,
-        "lastT": 1796324400000,
+        "lastT": 1796325300000,
         "startUnits": 1,
-        "unitsNow": 0.97637399,
-        "gainPct": -2.36,
+        "unitsNow": 0.9815064,
+        "gainPct": -1.85,
         "holding": false
       },
       "30m": {
@@ -42912,10 +42898,10 @@
         "cash": 48444.72464785359,
         "trips": 545,
         "sells": 546,
-        "lastT": 1796322600000,
+        "lastT": 1796324400000,
         "startUnits": 1,
-        "unitsNow": 0.93407408,
-        "gainPct": -6.59,
+        "unitsNow": 0.94211763,
+        "gainPct": -5.79,
         "holding": false
       },
       "1H": {
@@ -58625,7 +58611,7 @@
         "clOrdID": "cipherStop1795394620385",
         "at": 1795394620556,
         "source": "placed",
-        "checkedAt": 1796323498281,
+        "checkedAt": 1796326198111,
         "venueStatus": "Untriggered"
       },
       "target": {
@@ -58636,7 +58622,7 @@
         "clOrdID": "cipherTarget1795394620895",
         "at": 1795394621220,
         "source": "placed",
-        "checkedAt": 1796323499290,
+        "checkedAt": 1796326198431,
         "venueStatus": "New"
       }
     },
@@ -58691,7 +58677,7 @@
         "clOrdID": "cipherStop1795398221939",
         "at": 1795398222110,
         "source": "placed",
-        "checkedAt": 1796323497576,
+        "checkedAt": 1796326197316,
         "venueStatus": "Untriggered"
       },
       "history": [
@@ -58714,7 +58700,7 @@
         "clOrdID": "cipherTarget1795398222121",
         "at": 1795398222445,
         "source": "placed",
-        "checkedAt": 1796323497885,
+        "checkedAt": 1796326197888,
         "venueStatus": "New"
       }
     },
@@ -58797,16 +58783,16 @@
     }
   },
   "cipher_protect_check": {
-    "at": "2026-12-03T19:14:59.549Z",
+    "at": "2026-12-03T19:29:58.431Z",
     "checks": [
-      "ATOM|long stop: Untriggered",
-      "ATOM|long target: New",
-      "LTC|short target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
-      "SOL|long stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})"
+      "LINK|long stop: Untriggered",
+      "LINK|long target: New",
+      "ETH|long stop: Untriggered",
+      "ETH|long target: New"
     ]
   },
   "cipher_health": {
-    "at": "2026-12-03T19:15:08.840Z",
+    "at": "2026-12-03T19:30:06.333Z",
     "status": "WARN",
     "mode": "armed",
     "positions": 6,
@@ -58987,7 +58973,7 @@
         },
         "pulled": 1796322579724
       },
-      "tries": 4,
+      "tries": 5,
       "firstAt": 1796322617401
     }
   ],
