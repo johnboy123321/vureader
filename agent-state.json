@@ -1,6 +1,169 @@
 {
-  "cipher_cursor": 20,
+  "cipher_cursor": 16,
   "cipher_log": [
+    {
+      "at": "2026-12-03T18:30:27.387Z",
+      "result": "HEALTH WARN",
+      "skipped": "some closes have no venue fill yet (retrying; not counted until found) · 1265 min since the previous run (expected ≤ 45)"
+    },
+    {
+      "at": "2026-12-03T18:30:27.329Z",
+      "coin": "BTC",
+      "result": "FLIP OUT OF SYNC",
+      "skipped": "the book holds 555.95 USDT but the SPOT wallet has 4.94 USDT and 0.00463496 BTC (~273.16 USDT). Nothing can be traded until the two agree — check whether the balance was moved off the spot wallet, then re-arm to reseed from what is actually there."
+    },
+    {
+      "at": "2026-12-03T18:30:26.273Z",
+      "coin": "BTC",
+      "result": "ACCUM PASS",
+      "skipped": "red dot, but no sell: the 1H dot flip holds the coins — ladder stood down."
+    },
+    {
+      "at": "2026-12-03T18:30:25.172Z",
+      "result": "BREAKER",
+      "skipped": "3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
+    },
+    {
+      "at": "2026-12-03T18:30:25.139Z",
+      "coin": "FIL",
+      "dir": "long",
+      "book": "fast",
+      "gradedOn": "venue_fill",
+      "closedBy": "venue_stop",
+      "quality": 5.5,
+      "how": "stop",
+      "outcome": "loss",
+      "klass": "strategy",
+      "execution": "filled",
+      "R": -1.02,
+      "entry": 0.5175,
+      "exit": 0.483,
+      "countsForStats": true,
+      "countsForStreak": true,
+      "result": "RESOLVED",
+      "skipped": "FIL long stop at 0.483000 — the stop bundled on the entry order filled at 0.483000"
+    },
+    {
+      "at": "2026-12-03T18:30:25.122Z",
+      "coin": "AVAX",
+      "dir": "long",
+      "book": "swing",
+      "gradedOn": "venue_fill",
+      "closedBy": "venue_stop",
+      "quality": 6,
+      "how": "stop",
+      "outcome": "loss",
+      "klass": "strategy",
+      "execution": "filled",
+      "R": -1.012,
+      "entry": 6.687,
+      "exit": 5.865,
+      "countsForStats": true,
+      "countsForStreak": true,
+      "result": "RESOLVED",
+      "skipped": "AVAX long stop at 5.8650 — the stop bundled on the entry order filled at 5.8650"
+    },
+    {
+      "at": "2026-12-03T18:30:25.106Z",
+      "result": "FILL LOOKUP EMPTY",
+      "skipped": "1 of 3 closed position(s) had no closing fill at the venue yet — retried next run, NOT graded from the price range: APT short (try 1/8). Venue answers: /exchange/order/v2/tradingList → http 200 code 0, 200 row(s), 200 for APTUSDT; first row {\"createdAt\":1796284800026,\"symbol\":\"APTUSDT\",\"currency\":\"USDT\",\"action\":13,\"tradeType\":4,\"execQtyRq\":\"507\",\"execPriceRp\":\"0.3886\",\"side\":2,\"orderQtyRq\":\"0\",\"priceRp\":\"0\",\"execValueRv\":\"197.0202\",\"feeRateRr\":\"-0.0001\",\"execFeeRv\":\"-0.01970202\",\"ordType\":0,\"exe ;; /api-data/g-futures/trades → http 200 code 0, 98 row(s), 98 for APTUSDT; first row {\"transactTimeNs\":1796284800026334000,\"symbol\":\"APTUSDT\",\"currency\":\"USDT\",\"action\":\"SettleFundingFee\",\"posSide\":\"Short\",\"side\":\"Sell\",\"tradeType\":\"Funding\",\"execQtyRq\":\"507\",\"execPriceRp\":\"0.3886\",\"orderQtyRq\":\"0\",\"priceRp\":\"0\",\"execValueRv\":\"197.0202\",\"feeRa ;; "
+    },
+    {
+      "at": "2026-12-03T18:30:12.751Z",
+      "coin": "ATOM",
+      "dir": "long",
+      "result": "TARGET PLACED",
+      "skipped": "resting reduce-only limit at the plan's target 1.2710 — the trade can now end at its own target at the exchange, not only when the bot happens to look."
+    },
+    {
+      "at": "2026-12-03T18:30:12.570Z",
+      "coin": "ATOM",
+      "dir": "long",
+      "result": "STOP ATTACHED",
+      "skipped": "attached the plan's stop at 1.1092. Recorded, so it will not be attached again while this position lives."
+    },
+    {
+      "at": "2026-12-03T18:30:08.616Z",
+      "coin": "ATOM",
+      "dir": "long",
+      "book": "swing",
+      "result": "ADOPTED",
+      "skipped": "held with no plan (predates the books feature) — given a swing10 stop 1.1092 and target 1.2710 from today's daily structure at 1.1590 (venue average entry 1.1767), swing book. Not counted in the strategy's stats. The stop sweep below attaches it."
+    },
+    {
+      "at": "2026-12-03T18:30:08.283Z",
+      "shadow": "insight_scan",
+      "result": "EVIDENCE",
+      "skipped": "stable insights now: breadth=few above 200D 0.257R over 339; btc-extension=btc <-10% of 200D 0.257R over 339; direction=long 0.159R over 303; detector=divergence 0.872R over 101; timeframe=1D -1R over 40; direction=short 1.076R over 36. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2026-12-03T18:30:08.271Z",
+      "shadow": "relative_strength",
+      "result": "EVIDENCE",
+      "skipped": "rank boxes now stable: b. below middle pays 0.309R over 63; d. with the leader pays 0.486R over 83. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2026-12-03T18:30:08.261Z",
+      "shadow": "regime_direction",
+      "result": "EVIDENCE",
+      "skipped": "regime boxes now stable: long|bear pays 0.159R over 303. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2026-12-03T18:29:46.527Z",
+      "coin": "LTC",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
+    },
+    {
+      "at": "2026-12-03T18:29:46.105Z",
+      "coin": "SUI",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-12-03T18:29:45.952Z",
+      "coin": "UNI",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T18:29:45.645Z",
+      "coin": "NEAR",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T18:29:45.326Z",
+      "coin": "SOL",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
+    },
+    {
+      "at": "2026-12-03T18:29:45.181Z",
+      "coin": "ETH",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-03T18:29:44.869Z",
+      "coin": "POL",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
+    {
+      "at": "2026-12-03T18:29:44.483Z",
+      "coin": "APT",
+      "dir": "long",
+      "book": "swing",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
+    },
     {
       "at": "2026-12-02T21:25:05.179Z",
       "coin": "APT",
@@ -2226,354 +2389,22 @@
       "book": "swing",
       "score": 6,
       "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
-    },
-    {
-      "at": "2026-12-02T01:34:35.510Z",
-      "coin": "SUI",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T01:34:35.324Z",
-      "coin": "BCH",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:34:35.134Z",
-      "coin": "UNI",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:34:34.590Z",
-      "coin": "DOGE",
-      "dir": "short",
-      "entry": 0.05874,
-      "sl": 0.06112360499104049,
-      "tp1": 0.05635639500895951,
-      "tp2": 0.0533768887701589,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "up",
-      "zone": null,
-      "result": "SKIPPED (venue)",
-      "skipped": "DOGEUSDT is benched — the venue does not list this symbol at all. Refused 10×; trying again in 15h.",
-      "rejection": {
-        "label": "the venue does not list this symbol at all",
-        "klass": "execution_artifact",
-        "cause": "venue",
-        "code": "39999"
-      },
-      "countsForStats": false
-    },
-    {
-      "at": "2026-12-02T01:34:30.260Z",
-      "result": "EXPIRE FAILED",
-      "skipped": "2 order(s) past the 8h expiry did not cancel: ATOM long (51h), ATOM long (49h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
-    },
-    {
-      "at": "2026-12-02T01:20:04.093Z",
-      "coin": "APT",
-      "dir": "short",
-      "book": "fast",
-      "result": "RE-PLANNED",
-      "skipped": "its plan (entry 0.381200, stop 0.421529) was 13.5R from the venue's average entry 0.925360 — written for a different fill. Replaced a swing10 stop 0.421529 and target 0.290460 from today's daily structure at 0.381200 (venue average entry 0.925360), fast book. Not counted in the strategy's stats. The stop sweep below attaches it."
-    },
-    {
-      "at": "2026-12-02T01:19:36.700Z",
-      "coin": "ETH",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:36.517Z",
-      "coin": "BTC",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:36.146Z",
-      "coin": "AAVE",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T01:19:35.953Z",
-      "coin": "AVAX",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:35.762Z",
-      "coin": "DOT",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T01:19:35.532Z",
-      "coin": "OP",
-      "dir": "short",
-      "entry": 0.07243,
-      "sl": 0.07305218013043409,
-      "tp1": 0.0718078198695659,
-      "tp2": 0.07103009470652329,
-      "score": 6,
-      "stopKind": "FVG",
-      "trend": "none",
-      "zone": {
-        "src": "FVG",
-        "top": 0.07291,
-        "bottom": 0.07249,
-        "awayPct": 0.08
-      },
-      "skipped": "REFUSED — stop only 0.86% from entry — below the 2.2% floor, costs would eat 26% of the risk"
-    },
-    {
-      "at": "2026-12-02T01:19:35.337Z",
-      "coin": "FIL",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:35.104Z",
-      "coin": "ARB",
-      "dir": "short",
-      "entry": 0.11648,
-      "sl": 0.11802863980570506,
-      "tp1": 0.11493136019429494,
-      "tp2": 0.1129955604371636,
-      "score": 6,
-      "stopKind": "FVG",
-      "trend": "up",
-      "zone": {
-        "src": "FVG",
-        "top": 0.11777,
-        "bottom": 0.11719,
-        "awayPct": 0.61
-      },
-      "skipped": "REFUSED — stop only 1.33% from entry — below the 2.2% floor, costs would eat 17% of the risk"
-    },
-    {
-      "at": "2026-12-02T01:19:34.896Z",
-      "coin": "LINK",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:34.705Z",
-      "coin": "LTC",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "REFUSED — would open a long against an existing short on LTC in the swing book. This bot does not hedge within a book."
-    },
-    {
-      "at": "2026-12-02T01:19:34.316Z",
-      "coin": "SUI",
-      "dir": "long",
-      "book": "swing",
-      "score": 6,
-      "skipped": "correlation guard — already 4 long positions in the swing book (max 3)"
-    },
-    {
-      "at": "2026-12-02T01:19:34.106Z",
-      "coin": "BCH",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-02T01:19:29.143Z",
-      "result": "EXPIRE FAILED",
-      "skipped": "2 order(s) past the 8h expiry did not cancel: ATOM long (50h), ATOM long (49h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
-    },
-    {
-      "at": "2026-12-02T01:05:05.125Z",
-      "coin": "APT",
-      "dir": "short",
-      "book": "fast",
-      "result": "RE-PLANNED",
-      "skipped": "its plan (entry 0.381200, stop 0.421529) was 13.5R from the venue's average entry 0.925360 — written for a different fill. Replaced a swing10 stop 0.421529 and target 0.290460 from today's daily structure at 0.381200 (venue average entry 0.925360), fast book. Not counted in the strategy's stats. The stop sweep below attaches it."
-    },
-    {
-      "at": "2026-12-02T01:04:38.530Z",
-      "coin": "DOGE",
-      "dir": "short",
-      "entry": 0.05874,
-      "sl": 0.06112360499104049,
-      "tp1": 0.05635639500895951,
-      "tp2": 0.0533768887701589,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "up",
-      "zone": null,
-      "result": "SKIPPED (venue)",
-      "skipped": "DOGEUSDT is benched — the venue does not list this symbol at all. Refused 10×; trying again in 15h.",
-      "rejection": {
-        "label": "the venue does not list this symbol at all",
-        "klass": "execution_artifact",
-        "cause": "venue",
-        "code": "39999"
-      },
-      "countsForStats": false
     }
   ],
-  "cipher_fired": {
-    "NEAR|short|2026-12-02": 1796169880019
-  },
+  "cipher_fired": {},
   "cipher_heartbeat": {
-    "at": "2026-12-02T21:25:16.457Z",
+    "at": "2026-12-03T18:30:27.395Z",
     "scanned": 20,
-    "candidates": 5,
+    "candidates": 4,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 71574
+    "ms": 70109
   },
-  "cipher_attempts": {
-    "NEAR|short|2026-12-02": 1
-  },
+  "cipher_attempts": {},
   "cipher_shadow": {
     "rank_vs_threshold": {
       "records": [
-        {
-          "at": 1794949426806,
-          "arm": "baseline",
-          "coin": "INJ",
-          "dir": "short",
-          "tf": "1H",
-          "entry": 7.134,
-          "stop": 7.393386817979211,
-          "target": 6.550379659546776,
-          "quality": 5,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.571,
-          "regDist": -11,
-          "breadth": 0.2,
-          "crowd": 0.8,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1794949427199,
-          "arm": "baseline",
-          "coin": "OP",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.07726,
-          "stop": 0.07349567129694662,
-          "target": 0.08572973958187009,
-          "quality": 6,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.143,
-          "regDist": -11,
-          "breadth": 0.2,
-          "crowd": 0.93,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1794949427568,
-          "arm": "baseline",
-          "coin": "APT",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.447,
-          "stop": 0.42969588655932783,
-          "target": 0.4859342552415124,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.095,
-          "regDist": -11,
-          "breadth": 0.2,
-          "crowd": -0.4,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1794949427752,
-          "arm": "variant",
-          "coin": "OP",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.07726,
-          "stop": 0.07349567129694662,
-          "target": 0.08572973958187009,
-          "quality": 6,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.143,
-          "regDist": -11,
-          "breadth": 0.2,
-          "crowd": 0.93,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1794952130221,
-          "arm": "variant",
-          "coin": "APT",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.447,
-          "stop": 0.42969588655932783,
-          "target": 0.4859342552415124,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.095,
-          "regDist": -11,
-          "breadth": 0.2,
-          "crowd": -0.18,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1794953027230,
-          "arm": "baseline",
-          "coin": "OP",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.07722,
-          "stop": 0.07349562334715076,
-          "target": 0.08559984746891078,
-          "quality": 6,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.143,
-          "regDist": -11,
-          "breadth": 0.15,
-          "crowd": 1.06,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
         {
           "at": 1794953028250,
           "arm": "baseline",
@@ -10562,7 +10393,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795392792123,
@@ -10646,7 +10481,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795393692388,
@@ -10667,7 +10506,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795395498761,
@@ -10688,7 +10531,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795449634653,
@@ -10907,7 +10754,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481099169,
@@ -10928,7 +10779,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481099541,
@@ -10949,7 +10804,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481099906,
@@ -11054,7 +10913,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481994016,
@@ -11075,7 +10938,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481998508,
@@ -11096,7 +10963,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795481998685,
@@ -11117,7 +10988,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795483802699,
@@ -11138,7 +11013,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795483802877,
@@ -11159,7 +11038,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795484701625,
@@ -11205,7 +11088,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795485600506,
@@ -11378,7 +11265,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795565141678,
@@ -11445,7 +11336,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795565142408,
@@ -11508,7 +11403,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795566037099,
@@ -11550,7 +11449,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795566039049,
@@ -12316,7 +12219,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795651259113,
@@ -12337,7 +12244,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795651259393,
@@ -12421,7 +12332,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795653046890,
@@ -12463,7 +12378,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795669923174,
@@ -12572,7 +12491,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795738407862,
@@ -12618,7 +12541,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795738408612,
@@ -12723,7 +12650,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795738410061,
@@ -12744,7 +12675,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795738410239,
@@ -12786,7 +12721,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795739316171,
@@ -12807,7 +12746,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795740207920,
@@ -12871,7 +12814,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795782078932,
@@ -12892,7 +12839,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795803237591,
@@ -12913,7 +12864,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1795804133253,
@@ -13149,7 +13101,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795829452002,
@@ -13170,7 +13126,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795829452391,
@@ -13191,7 +13151,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795829452754,
@@ -13451,7 +13415,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795833057002,
@@ -13472,7 +13440,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795833950171,
@@ -13493,7 +13465,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795833950353,
@@ -13645,7 +13621,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1795896867054,
@@ -13666,7 +13643,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1795909430012,
@@ -13709,7 +13687,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1795911225316,
@@ -13751,7 +13730,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795911226070,
@@ -13836,7 +13819,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1795911228076,
@@ -13878,7 +13862,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795912124259,
@@ -14195,7 +14183,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 0.133,
+          "gtf": "30m"
         },
         {
           "at": 1795968647756,
@@ -14216,7 +14205,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 0.091,
+          "gtf": "30m"
         },
         {
           "at": 1795969546414,
@@ -14237,7 +14227,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795970445726,
@@ -14258,7 +14249,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795973148197,
@@ -14279,7 +14271,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795985863143,
@@ -14322,7 +14315,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795986762127,
@@ -14431,7 +14425,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795997557635,
@@ -14452,7 +14447,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795997558090,
@@ -14515,7 +14514,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1795997558798,
@@ -14557,7 +14557,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1795997559021,
@@ -14683,7 +14687,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796041426693,
@@ -14704,7 +14709,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796041428096,
@@ -14725,7 +14731,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796058528591,
@@ -14768,7 +14775,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796093901826,
@@ -14810,7 +14821,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796093902651,
@@ -14831,7 +14843,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796093903069,
@@ -14873,7 +14889,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796093903457,
@@ -14894,7 +14914,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796093903657,
@@ -14936,7 +14960,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796094792873,
@@ -14957,7 +14985,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796098401775,
@@ -14978,7 +15010,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796098402588,
@@ -14999,7 +15032,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "1H"
         },
         {
           "at": 1796105599059,
@@ -15020,7 +15054,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796109194453,
@@ -15063,7 +15098,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796158187237,
@@ -15084,7 +15120,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1796159080970,
@@ -15105,7 +15142,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796159082893,
@@ -15126,7 +15164,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796162686365,
@@ -15147,7 +15186,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796162688090,
@@ -15168,7 +15208,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796166280649,
@@ -15233,7 +15274,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796169882756,
@@ -15254,7 +15299,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796169883095,
@@ -15275,7 +15324,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796169883453,
@@ -15296,7 +15349,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796169883804,
@@ -15339,7 +15396,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "1H"
         },
         {
           "at": 1796169884308,
@@ -15360,7 +15418,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796170778741,
@@ -15381,7 +15443,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796170781089,
@@ -15402,7 +15468,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796229576883,
@@ -15423,7 +15493,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796231373866,
@@ -15444,7 +15518,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796232272359,
@@ -15465,7 +15540,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796232272558,
@@ -15486,7 +15565,11 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "4H",
+          "R2": -1,
+          "how2": "stop",
+          "gtf2": "1H"
         },
         {
           "at": 1796234975275,
@@ -15507,7 +15590,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1796238575350,
@@ -15525,6 +15609,133 @@
           "regDist": -16.5,
           "breadth": 0.1,
           "crowd": 0.65,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": 2.25,
+          "gtf": "30m"
+        },
+        {
+          "at": 1796322587604,
+          "arm": "baseline",
+          "coin": "POL",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 0.07419,
+          "stop": 0.0682705301200664,
+          "target": 0.08750880722985063,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.174,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": 1.96,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796322587872,
+          "arm": "baseline",
+          "coin": "SUI",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 0.6588,
+          "stop": 0.6021206194641815,
+          "target": 0.7863286062055919,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.435,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": 0.47,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796322588122,
+          "arm": "baseline",
+          "coin": "LTC",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 41.64,
+          "stop": 39.56480124637355,
+          "target": 46.30919719565952,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.261,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": 2.11,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796322588368,
+          "arm": "variant",
+          "coin": "APT",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 0.3764,
+          "stop": 0.3407464737258028,
+          "target": 0.45662043411694375,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.696,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": -0.72,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796322588493,
+          "arm": "variant",
+          "coin": "POL",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 0.07419,
+          "stop": 0.0682705301200664,
+          "target": 0.08750880722985063,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.174,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": 1.96,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796322588608,
+          "arm": "variant",
+          "coin": "SUI",
+          "dir": "long",
+          "tf": "1D",
+          "entry": 0.6588,
+          "stop": 0.6021206194641815,
+          "target": 0.7863286062055919,
+          "quality": 6,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.435,
+          "regDist": -17.4,
+          "breadth": 0.06,
+          "crowd": 0.47,
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
@@ -15784,33 +15995,9 @@
       "history": [],
       "arms": {
         "bars20": {
-          "sum": -208.5712477164283,
-          "n": 2241,
+          "sum": -215.23128257467215,
+          "n": 2265,
           "seen": [
-            "NEAR1794271016787",
-            "DOGE1794442492098",
-            "BTC1794427936219",
-            "ADA1794439786971",
-            "APT1794439788652",
-            "SUI1794440683548",
-            "OP1794439788024",
-            "LTC1794355746486",
-            "ARB1794097310532",
-            "ARB1794192213569",
-            "ARB1794271016063",
-            "APT1793318979637",
-            "FIL1794212098201",
-            "AAVE1793579307077",
-            "INJ1793939084342",
-            "LINK1794499301126",
-            "LINK1794502897023",
-            "AAVE1794495700362",
-            "AAVE1794499298647",
-            "AAVE1794502898060",
-            "AAVE1794516210535",
-            "AAVE1794518015564",
-            "AAVE1794526117038",
-            "DOT1794516212770",
             "XRP1794470488435",
             "XRP1794487599251",
             "APT1794518918667",
@@ -16386,44 +16573,37 @@
             "ARB1796166280649",
             "OP1796158185859",
             "OP1796159080970",
-            "OP1796162686365"
+            "OP1796162686365",
+            "FIL1796231373866",
+            "FIL1796234975275",
+            "OP1796238575350",
+            "AVAX1795969546414",
+            "FIL1795970445726",
+            "FIL1795985863143",
+            "FIL1795997557398",
+            "FIL1796041428096",
+            "ARB1796098401775",
+            "AAVE1795973148197",
+            "DOGE1796158187237",
+            "DOGE1796169884143",
+            "INJ1796093902221",
+            "INJ1796098402588",
+            "LTC1795739313463",
+            "LTC1795829449368",
+            "LTC1795926610054",
+            "LTC1795997557635",
+            "LTC1796094790600",
+            "ATOM1795985863763",
+            "ATOM1795997558562",
+            "ATOM1796011587563",
+            "ATOM1796041426693",
+            "NEAR1796169883804"
           ]
         },
         "bars40": {
-          "sum": -330.26062730349884,
-          "n": 2197,
+          "sum": -323.38580105905305,
+          "n": 2228,
           "seen": [
-            "SOL1794387856893",
-            "SOL1794398650475",
-            "NEAR1794271016787",
-            "DOGE1794442492098",
-            "BTC1794427936219",
-            "INJ1793909554286",
-            "UNI1793910451139",
-            "LTC1794355746486",
-            "ARB1794097310532",
-            "ARB1794192213569",
-            "ARB1794271016063",
-            "APT1793318979637",
-            "INJ1793926388472",
-            "AAVE1793579307077",
-            "INJ1793939084342",
-            "INJ1794388758279",
-            "LINK1794499301126",
-            "LINK1794502897023",
-            "AAVE1794495700362",
-            "AAVE1794499298647",
-            "AAVE1794502898060",
-            "AAVE1794516210535",
-            "AAVE1794518015564",
-            "AAVE1794526117038",
-            "DOT1794516212770",
-            "XRP1794470488435",
-            "XRP1794487599251",
-            "FIL1794212098201",
-            "APT1794518918667",
-            "ETH1794487599069",
-            "SUI1794440683548",
             "INJ1794054389613",
             "DOGE1794516214365",
             "OP1794439788024",
@@ -16992,44 +17172,44 @@
             "ATOM1795968647756",
             "FIL1795939219156",
             "ARB1796166280649",
-            "NEAR1796109194453"
+            "NEAR1796109194453",
+            "FIL1796231373866",
+            "FIL1796234975275",
+            "OP1796158185859",
+            "OP1796159080970",
+            "OP1796162686365",
+            "OP1796238575350",
+            "LTC1795896864787",
+            "LTC1795911224935",
+            "AVAX1795969546414",
+            "FIL1795970445726",
+            "FIL1795985863143",
+            "FIL1795997557398",
+            "FIL1796041428096",
+            "ARB1796098401775",
+            "DOGE1796105599059",
+            "AAVE1795973148197",
+            "DOGE1796158187237",
+            "DOGE1796169884143",
+            "LINK1795803237591",
+            "INJ1796093902221",
+            "INJ1796098402588",
+            "LTC1795739313463",
+            "LTC1795829449368",
+            "LTC1795926610054",
+            "LTC1795997557635",
+            "LTC1796094790600",
+            "ATOM1795985863763",
+            "ATOM1795997558562",
+            "ATOM1796011587563",
+            "ATOM1796041426693",
+            "NEAR1796169883804"
           ]
         },
         "bars60": {
-          "sum": -270.7627360973402,
-          "n": 2196,
+          "sum": -262.7627360973402,
+          "n": 2227,
           "seen": [
-            "SOL1794387856893",
-            "SOL1794398650475",
-            "NEAR1794271016787",
-            "DOGE1794442492098",
-            "BTC1794427936219",
-            "LTC1794355746486",
-            "ARB1794097310532",
-            "ARB1794192213569",
-            "ARB1794271016063",
-            "APT1793318979637",
-            "AAVE1793579307077",
-            "INJ1793939084342",
-            "LINK1794499301126",
-            "LINK1794502897023",
-            "AAVE1794495700362",
-            "AAVE1794499298647",
-            "AAVE1794502898060",
-            "AAVE1794516210535",
-            "AAVE1794518015564",
-            "AAVE1794526117038",
-            "DOT1794516212770",
-            "XRP1794470488435",
-            "XRP1794487599251",
-            "FIL1794212098201",
-            "APT1794518918667",
-            "ETH1794487599069",
-            "SUI1794440683548",
-            "INJ1794054389613",
-            "DOGE1794516214365",
-            "OP1794439788024",
-            "LTC1794502898665",
             "LINK1794517115803",
             "LTC1794516211360",
             "ARB1794500194086",
@@ -17598,7 +17778,38 @@
             "ATOM1795965047825",
             "ATOM1795968647756",
             "ARB1796166280649",
-            "NEAR1796109194453"
+            "NEAR1796109194453",
+            "FIL1796231373866",
+            "FIL1796234975275",
+            "OP1796158185859",
+            "OP1796159080970",
+            "OP1796162686365",
+            "OP1796238575350",
+            "LTC1795896864787",
+            "LTC1795911224935",
+            "AVAX1795969546414",
+            "FIL1795970445726",
+            "FIL1795985863143",
+            "FIL1795997557398",
+            "FIL1796041428096",
+            "ARB1796098401775",
+            "DOGE1796105599059",
+            "AAVE1795973148197",
+            "DOGE1796158187237",
+            "DOGE1796169884143",
+            "LINK1795803237591",
+            "INJ1796093902221",
+            "INJ1796098402588",
+            "LTC1795739313463",
+            "LTC1795829449368",
+            "LTC1795926610054",
+            "LTC1795997557635",
+            "LTC1796094790600",
+            "ATOM1795985863763",
+            "ATOM1795997558562",
+            "ATOM1796011587563",
+            "ATOM1796041426693",
+            "NEAR1796169883804"
           ]
         }
       },
@@ -17610,72 +17821,17 @@
       "history": [],
       "arms": {
         "taker": {
-          "sum": -347.7989999999991,
-          "n": 2180
+          "sum": -362.93999999999903,
+          "n": 2235
         },
         "maker": {
-          "sum": -530.634999999997,
-          "n": 2180,
-          "filled": 1894,
-          "missed": 286
+          "sum": -539.347999999997,
+          "n": 2235,
+          "filled": 1940,
+          "missed": 295
         }
       },
       "seen": [
-        "DOT1794443391153",
-        "DOT1794456888671",
-        "DOT1794470487349",
-        "BTC1794427936219",
-        "DOGE1794442492098",
-        "SUI1794442492279",
-        "INJ1793939084342",
-        "ARB1794097310532",
-        "ARB1794192213569",
-        "ARB1794271016063",
-        "NEAR1794442491911",
-        "LTC1794355746486",
-        "INJ1793926388472",
-        "ETH1794528820264",
-        "ARB1794528822362",
-        "UNI1794528821569",
-        "APT1794518918667",
-        "LINK1794499301126",
-        "LINK1794502897023",
-        "LTC1794502898665",
-        "SUI1793318980425",
-        "OP1793405679471",
-        "INJ1794054389613",
-        "FIL1794212098201",
-        "OP1794439788024",
-        "SUI1794440683548",
-        "ADA1794442492822",
-        "XRP1794470488435",
-        "XRP1794487599251",
-        "XRP1794528820661",
-        "ETH1794487599069",
-        "AAVE1794495700362",
-        "AAVE1794499298647",
-        "AAVE1794502898060",
-        "AAVE1794516210535",
-        "AAVE1794518015564",
-        "AAVE1794526117038",
-        "LTC1794516211360",
-        "DOT1794516212770",
-        "DOGE1794516214365",
-        "DOGE1794528821172",
-        "LINK1794517115803",
-        "LINK1794528822741",
-        "SUI1794528821961",
-        "AAVE1794528823356",
-        "OP1794528824331",
-        "APT1794529721349",
-        "INJ1794516211760",
-        "INJ1794528823921",
-        "ARB1794500194086",
-        "ARB1794502897233",
-        "INJ1794542444297",
-        "FIL1794560305405",
-        "FIL1794561209142",
-        "SOL1794568406768",
         "FIL1794572006361",
         "FIL1794355746689",
         "FIL1794442493357",
@@ -18220,7 +18376,62 @@
         "FIL1795939219156",
         "ARB1796166280649",
         "NEAR1796109194453",
-        "NEAR1796169883804"
+        "NEAR1796169883804",
+        "AVAX1795392792010",
+        "AVAX1795481098778",
+        "AVAX1795566037359",
+        "AVAX1795829452391",
+        "ETH1795393691521",
+        "ETH1795481993650",
+        "ETH1795565142168",
+        "SUI1796170778741",
+        "DOT1795481099169",
+        "DOT1795565141305",
+        "DOT1795651259113",
+        "DOT1795738408235",
+        "DOT1795829451636",
+        "DOT1795911225704",
+        "DOT1796093901375",
+        "DOT1796169882756",
+        "ATOM1795481099541",
+        "ATOM1796169883453",
+        "SOL1795481994016",
+        "AAVE1795651258842",
+        "AAVE1795738407498",
+        "AAVE1795829452002",
+        "AAVE1796093902651",
+        "AAVE1796169883095",
+        "LTC1795739313463",
+        "LTC1795997557635",
+        "LTC1796094790600",
+        "LTC1796169882061",
+        "POL1795782076712",
+        "LINK1795803237591",
+        "LTC1795896864787",
+        "LTC1795911224935",
+        "ATOM1795965047825",
+        "ATOM1795968647756",
+        "AVAX1795969546414",
+        "FIL1795970445726",
+        "FIL1795997557398",
+        "FIL1796041428096",
+        "AAVE1795973148197",
+        "ATOM1795985863763",
+        "ATOM1795997558562",
+        "ATOM1796011587563",
+        "ATOM1796041426693",
+        "ARB1796098401775",
+        "INJ1796093902221",
+        "INJ1796098402588",
+        "DOGE1796105599059",
+        "OP1796158185859",
+        "OP1796159080970",
+        "OP1796162686365",
+        "OP1796238575350",
+        "DOGE1796158187237",
+        "DOGE1796169884143",
+        "FIL1796231373866",
+        "FIL1796234975275"
       ],
       "graderRev": "2026-09-12-window-guard"
     },
@@ -37153,16 +37364,82 @@
               "stable": true
             }
           ]
+        },
+        {
+          "at": 1796322608283,
+          "changed": "evidence",
+          "stable": [
+            {
+              "feature": "breadth",
+              "bucket": "few above 200D",
+              "n": 339,
+              "spanH": 357.1,
+              "meanR": 0.257,
+              "firstHalf": 0.269,
+              "secondHalf": 0.245,
+              "stable": true
+            },
+            {
+              "feature": "btc-extension",
+              "bucket": "btc <-10% of 200D",
+              "n": 339,
+              "spanH": 357.1,
+              "meanR": 0.257,
+              "firstHalf": 0.269,
+              "secondHalf": 0.245,
+              "stable": true
+            },
+            {
+              "feature": "direction",
+              "bucket": "long",
+              "n": 303,
+              "spanH": 335.5,
+              "meanR": 0.159,
+              "firstHalf": 0.088,
+              "secondHalf": 0.23,
+              "stable": true
+            },
+            {
+              "feature": "detector",
+              "bucket": "divergence",
+              "n": 101,
+              "spanH": 338.3,
+              "meanR": 0.872,
+              "firstHalf": 0.933,
+              "secondHalf": 0.812,
+              "stable": true
+            },
+            {
+              "feature": "timeframe",
+              "bucket": "1D",
+              "n": 40,
+              "spanH": 312.3,
+              "meanR": -1,
+              "firstHalf": -1,
+              "secondHalf": -1,
+              "stable": true
+            },
+            {
+              "feature": "direction",
+              "bucket": "short",
+              "n": 36,
+              "spanH": 357.1,
+              "meanR": 1.076,
+              "firstHalf": 1.347,
+              "secondHalf": 0.806,
+              "stable": true
+            }
+          ]
         }
       ],
-      "lastVerdict": "detector=divergence:+,quality=q6+:+"
+      "lastVerdict": "breadth=few above 200D:+,btc-extension=btc <-10% of 200D:+,detector=divergence:+,direction=long:+,direction=short:+,timeframe=1D:-"
     },
     "brain_autopsy": {
       "records": [],
       "promoted": false,
       "history": [],
       "offNoted": 1787338715872,
-      "spendDay": "2026-12-02",
+      "spendDay": "2026-12-03",
       "spendUsd": 0,
       "calls": 0
     },
@@ -38215,9 +38492,54 @@
               "sign": "costs"
             }
           ]
+        },
+        {
+          "at": 1796322608261,
+          "changed": "evidence",
+          "boxes": {
+            "long|bull": {
+              "n": 0,
+              "spanH": 0,
+              "meanR": null,
+              "firstHalf": null,
+              "secondHalf": null
+            },
+            "long|bear": {
+              "n": 303,
+              "spanH": 335.5,
+              "meanR": 0.159,
+              "firstHalf": 0.088,
+              "secondHalf": 0.23
+            },
+            "short|bull": {
+              "n": 0,
+              "spanH": 0,
+              "meanR": null,
+              "firstHalf": null,
+              "secondHalf": null
+            },
+            "short|bear": {
+              "n": 36,
+              "spanH": 357.1,
+              "meanR": 1.076,
+              "firstHalf": 1.347,
+              "secondHalf": 0.806
+            }
+          },
+          "trustworthy": [
+            {
+              "box": "long|bear",
+              "n": 303,
+              "spanH": 335.5,
+              "meanR": 0.159,
+              "firstHalf": 0.088,
+              "secondHalf": 0.23,
+              "sign": "pays"
+            }
+          ]
         }
       ],
-      "lastVerdict": "long|bear:costs"
+      "lastVerdict": "long|bear:pays"
     },
     "relative_strength": {
       "records": [],
@@ -42389,9 +42711,63 @@
               "sign": "pays"
             }
           ]
+        },
+        {
+          "at": 1796322608270,
+          "changed": "evidence",
+          "boxes": {
+            "a. fighting the field": {
+              "n": 136,
+              "spanH": 354.4,
+              "meanR": 0.074,
+              "firstHalf": -0.248,
+              "secondHalf": 0.395
+            },
+            "b. below middle": {
+              "n": 63,
+              "spanH": 316.8,
+              "meanR": 0.309,
+              "firstHalf": 0.33,
+              "secondHalf": 0.289
+            },
+            "c. above middle": {
+              "n": 57,
+              "spanH": 338.3,
+              "meanR": 0.302,
+              "firstHalf": 0.393,
+              "secondHalf": 0.215
+            },
+            "d. with the leader": {
+              "n": 83,
+              "spanH": 356.1,
+              "meanR": 0.486,
+              "firstHalf": 0.66,
+              "secondHalf": 0.315
+            }
+          },
+          "trustworthy": [
+            {
+              "box": "b. below middle",
+              "n": 63,
+              "spanH": 316.8,
+              "meanR": 0.309,
+              "firstHalf": 0.33,
+              "secondHalf": 0.289,
+              "sign": "pays"
+            },
+            {
+              "box": "d. with the leader",
+              "n": 83,
+              "spanH": 356.1,
+              "meanR": 0.486,
+              "firstHalf": 0.66,
+              "secondHalf": 0.315,
+              "sign": "pays"
+            }
+          ]
         }
       ],
-      "lastVerdict": "d. with the leader:pays"
+      "lastVerdict": "b. below middle:pays,d. with the leader:pays"
     },
     "crowd_positioning": {
       "records": [],
@@ -42417,7 +42793,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796246706262,
+        "at": 1796322609214,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -42425,39 +42801,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796246713434
-    },
-    "AVAX|long": {
-      "coin": "AVAX",
-      "dir": "long",
-      "size": 12.3,
-      "book": "swing",
-      "plan": {
-        "entry": 6.687,
-        "stop": 5.875048722348486,
-        "target": 8.513890374715906
-      },
-      "since": 1795392808361,
-      "avgEntry": 6.679,
-      "setup": "rollover",
-      "setupTf": "1D",
-      "quality": 6,
-      "lastSeen": 1796246713434
-    },
-    "APT|short": {
-      "coin": "APT",
-      "dir": "short",
-      "size": 507,
-      "book": "fast",
-      "plan": {
-        "entry": 0.3812,
-        "stop": 0.4215287975263051,
-        "target": 0.2904602055658134
-      },
-      "since": 1788435411143,
-      "avgEntry": 0.925359566,
-      "adopted": 1796246705179,
-      "lastSeen": 1796246713434
+      "lastSeen": 1796322625155
     },
     "LTC|short": {
       "coin": "LTC",
@@ -42472,24 +42816,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796246713434
-    },
-    "FIL|long": {
-      "coin": "FIL",
-      "dir": "long",
-      "size": 296,
-      "book": "fast",
-      "plan": {
-        "entry": 0.5175,
-        "stop": 0.4836601611452847,
-        "target": 0.5936396374231093
-      },
-      "since": 1796053152689,
-      "avgEntry": 0.509,
-      "setup": "rollover",
-      "setupTf": "4H",
-      "quality": 5.5,
-      "lastSeen": 1796246713434
+      "lastSeen": 1796322625155
     },
     "ETH|long": {
       "coin": "ETH",
@@ -42506,7 +42833,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796246713434
+      "lastSeen": 1796322625155
     },
     "BNB|long": {
       "coin": "BNB",
@@ -42523,7 +42850,7 @@
       "setup": "rollover",
       "setupTf": "1D",
       "quality": 6,
-      "lastSeen": 1796246713434
+      "lastSeen": 1796322625155
     },
     "LINK|long": {
       "coin": "LINK",
@@ -42538,44 +42865,40 @@
       "since": 1795398215480,
       "avgEntry": 8.912,
       "adopted": 1795398215715,
-      "lastSeen": 1796246713434
+      "lastSeen": 1796322625155
+    },
+    "ATOM|long": {
+      "coin": "ATOM",
+      "dir": "long",
+      "size": 449,
+      "book": "swing",
+      "plan": {
+        "entry": 1.159,
+        "stop": 1.1092401842351032,
+        "target": 1.2709595854710178
+      },
+      "since": 1796322608451,
+      "avgEntry": 1.176739421,
+      "adopted": 1796322608616,
+      "lastSeen": 1796322625155
     }
   },
   "cipher_books": {
-    "APT|short": "fast",
     "LTC|short": "swing",
     "SOL|long": "fast",
     "ETH|long": "swing",
     "BNB|long": "swing",
-    "AVAX|long": "swing",
-    "FIL|long": "fast"
+    "ATOM|long": "swing"
   },
-  "cipher_resting": {
-    "agentATOM1795993059204": {
-      "symbol": "ATOMUSDT",
-      "clOrdID": "agentATOM1795993059204",
-      "orderID": "7fde2316-e9f6-45c7-b512-a53704b25df5",
-      "coin": "ATOM",
-      "dir": "long",
-      "at": 1795993059922
-    },
-    "agentATOM1795997554354": {
-      "symbol": "ATOMUSDT",
-      "clOrdID": "agentATOM1795997554354",
-      "orderID": "42f858f6-2be3-4a4d-bcfb-08763216792a",
-      "coin": "ATOM",
-      "dir": "long",
-      "at": 1795997555170
-    }
-  },
+  "cipher_resting": {},
   "cipher_breaker": {
-    "dayKey": "2026-12-02",
-    "dayEq": 131555.62523807987,
+    "dayKey": "2026-12-03",
+    "dayEq": 131578.10691797387,
     "weekKey": 2970,
     "weekEq": 131513.78186118387,
-    "streak": 2,
-    "pausedUntil": 0,
-    "pausedWhy": ""
+    "streak": 1,
+    "pausedUntil": 1796365825164,
+    "pausedWhy": "3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
   },
   "cipher_accum": {
     "units": 0,
@@ -42583,15 +42906,15 @@
     "open": [],
     "sells": 0,
     "fills": 0,
-    "lastDay": "2026-12-01",
+    "lastDay": "2026-12-02",
     "startedAt": "2026-08-18",
     "lastFillT": 0,
     "startUnits": 0.00767931,
     "coreUnits": 0,
-    "highWater": 0.009430526481567754,
+    "highWater": 0.00943348681257944,
     "startPx": 64730.8,
-    "unitsNow": 0.009314,
-    "pxNow": 59690.4,
+    "unitsNow": 0.009433,
+    "pxNow": 58934.2,
     "trigger": "pump1",
     "spot": {
       "ready": true,
@@ -42609,65 +42932,65 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796246714182
+      "checkedAt": 1796322625945
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
     "exec": "armed",
     "flips": {
       "5m": {
-        "units": 0.5500125386594195,
+        "units": 0.5836549244056799,
         "cash": 0,
-        "trips": 2945,
-        "sells": 2945,
-        "lastT": 1796246700000,
+        "trips": 2971,
+        "sells": 2971,
+        "lastT": 1796322600000,
         "startUnits": 1,
-        "unitsNow": 0.55001254,
-        "gainPct": -45,
+        "unitsNow": 0.58365492,
+        "gainPct": -41.63,
         "holding": true
       },
       "15m": {
         "units": 0,
-        "cash": 51540.02764598621,
-        "trips": 1043,
-        "sells": 1044,
-        "lastT": 1796245200000,
+        "cash": 50470.13864860635,
+        "trips": 1048,
+        "sells": 1049,
+        "lastT": 1796321700000,
         "startUnits": 1,
-        "unitsNow": 0.8657577,
-        "gainPct": -13.42,
+        "unitsNow": 0.97321476,
+        "gainPct": -2.68,
         "holding": false
       },
       "30m": {
-        "units": 0.8641769131464468,
-        "cash": 0,
-        "trips": 542,
-        "sells": 542,
-        "lastT": 1796243400000,
+        "units": 0,
+        "cash": 48444.72464785359,
+        "trips": 545,
+        "sells": 546,
+        "lastT": 1796320800000,
         "startUnits": 1,
-        "unitsNow": 0.86417691,
-        "gainPct": -13.58,
-        "holding": true
+        "unitsNow": 0.93415873,
+        "gainPct": -6.58,
+        "holding": false
       },
       "1H": {
-        "units": 1.0246074454375764,
+        "units": 1.13768400782526,
         "cash": 0,
-        "trips": 276,
-        "sells": 276,
-        "lastT": 1796241600000,
+        "trips": 278,
+        "sells": 278,
+        "lastT": 1796317200000,
         "startUnits": 1,
-        "unitsNow": 1.02460745,
-        "gainPct": 2.46,
+        "unitsNow": 1.13768401,
+        "gainPct": 13.77,
         "holding": true
       },
       "2H": {
-        "units": 1.0557989044395186,
+        "units": 1.0971533510204752,
         "cash": 0,
-        "trips": 112,
-        "sells": 112,
-        "lastT": 1796241600000,
+        "trips": 113,
+        "sells": 113,
+        "lastT": 1796320800000,
         "startUnits": 1,
-        "unitsNow": 1.0557989,
-        "gainPct": 5.58,
+        "unitsNow": 1.09715335,
+        "gainPct": 9.72,
         "holding": true
       },
       "3H": {
@@ -42675,10 +42998,10 @@
         "cash": 61960.171699926315,
         "trips": 90,
         "sells": 91,
-        "lastT": 1796227200000,
+        "lastT": 1796302800000,
         "startUnits": 1,
-        "unitsNow": 1.0430303,
-        "gainPct": 4.3,
+        "unitsNow": 1.13315176,
+        "gainPct": 13.32,
         "holding": false
       },
       "4H": {
@@ -42686,10 +43009,10 @@
         "cash": 52326.383184683276,
         "trips": 87,
         "sells": 88,
-        "lastT": 1796227200000,
+        "lastT": 1796299200000,
         "startUnits": 1,
-        "unitsNow": 0.87499387,
-        "gainPct": -12.5,
+        "unitsNow": 0.95696528,
+        "gainPct": -4.3,
         "holding": false
       },
       "1D": {
@@ -42697,7 +43020,7 @@
         "cash": 0,
         "trips": 38,
         "sells": 38,
-        "lastT": 1796083200000,
+        "lastT": 1796169600000,
         "startUnits": 1,
         "unitsNow": 1.45437253,
         "gainPct": 45.44,
@@ -42708,8 +43031,8 @@
       "tf": null,
       "want": "1H",
       "blocked": true,
-      "why": "the book holds 555.95 USDT but the SPOT wallet has 4.94 USDT and 0.00463496 BTC (~276.66 USDT). Nothing can be traded until the two agree — check whether the balance was moved off the spot wallet, then re-arm to reseed from what is actually there.",
-      "loggedAt": 1796169918104
+      "why": "the book holds 555.95 USDT but the SPOT wallet has 4.94 USDT and 0.00463496 BTC (~273.16 USDT). Nothing can be traded until the two agree — check whether the balance was moved off the spot wallet, then re-arm to reseed from what is actually there.",
+      "loggedAt": 1796322627329
     },
     "ladders": {
       "L3x4": {
@@ -42718,7 +43041,7 @@
         "trips": 35,
         "sells": 38,
         "fills": 22,
-        "lastT": 1796083200000,
+        "lastT": 1796169600000,
         "startUnits": 1,
         "open": [],
         "unitsNow": 1.04955946,
@@ -42732,7 +43055,7 @@
         "trips": 34,
         "sells": 38,
         "fills": 15,
-        "lastT": 1796083200000,
+        "lastT": 1796169600000,
         "startUnits": 1,
         "open": [],
         "unitsNow": 1.05915219,
@@ -42746,7 +43069,7 @@
         "trips": 35,
         "sells": 38,
         "fills": 56,
-        "lastT": 1796083200000,
+        "lastT": 1796169600000,
         "startUnits": 1,
         "open": [],
         "unitsNow": 1.03744129,
@@ -42773,6 +43096,66 @@
   },
   "cipher_unprotected": [],
   "cipher_ledger": [
+    {
+      "at": "2026-12-03T18:30:25.147Z",
+      "kind": "resolved",
+      "coin": "FIL",
+      "dir": "long",
+      "book": "fast",
+      "how": "stop",
+      "outcome": "loss",
+      "klass": "strategy",
+      "execution": "filled",
+      "R": -1.02,
+      "entry": 0.5175,
+      "stop": 0.4836601611452847,
+      "target": 0.5936396374231093,
+      "exit": 0.483,
+      "opened": 1796053152689,
+      "setup": "rollover",
+      "setupTf": "4H",
+      "quality": 5.5,
+      "closedBy": "venue_stop",
+      "gradedOn": "venue_fill",
+      "fill": {
+        "px": 0.483,
+        "ordType": "Stop",
+        "at": 1796290669776
+      },
+      "why": "the stop bundled on the entry order filled at 0.483000",
+      "countsForStats": true,
+      "countsForStreak": true
+    },
+    {
+      "at": "2026-12-03T18:30:25.131Z",
+      "kind": "resolved",
+      "coin": "AVAX",
+      "dir": "long",
+      "book": "swing",
+      "how": "stop",
+      "outcome": "loss",
+      "klass": "strategy",
+      "execution": "filled",
+      "R": -1.012,
+      "entry": 6.687,
+      "stop": 5.875048722348486,
+      "target": 8.513890374715906,
+      "exit": 5.865,
+      "opened": 1795392808361,
+      "setup": "rollover",
+      "setupTf": "1D",
+      "quality": 6,
+      "closedBy": "venue_stop",
+      "gradedOn": "venue_fill",
+      "fill": {
+        "px": 5.865,
+        "ordType": "Stop",
+        "at": 1796299767437
+      },
+      "why": "the stop bundled on the entry order filled at 5.8650",
+      "countsForStats": true,
+      "countsForStreak": true
+    },
     {
       "at": "2026-12-02T00:04:40.476Z",
       "kind": "rejected",
@@ -58190,148 +58573,6 @@
     ]
   },
   "cipher_protect": {
-    "APT|short": {
-      "symbol": "APTUSDT",
-      "posSide": "Short",
-      "since": 1788435411143,
-      "target": {
-        "px": 0.5680555849290321,
-        "sentPx": 0.56806,
-        "orderID": "29124f44-75b8-48d5-b4cd-7d5dc3cf546a",
-        "clOrdID": "cipherTarget1793048578269",
-        "at": 1793048578497,
-        "source": "placed",
-        "checkedAt": 1796246712414
-      },
-      "history": [
-        {
-          "leg": "stop",
-          "orderID": "d62f0350-baae-41cd-a57f-e78c93d6ba38",
-          "clOrdID": "cipherStop1793128993255"
-        },
-        {
-          "leg": "stop",
-          "orderID": "904c7cdd-5f21-41db-b5ef-a32fe7b3db27",
-          "clOrdID": "cipherStop1793146196700"
-        },
-        {
-          "leg": "stop",
-          "orderID": "2f2bafe9-c987-4a40-bade-667285dacc99",
-          "clOrdID": "cipherStop1793232248180"
-        },
-        {
-          "leg": "stop",
-          "orderID": "03343ae7-e5f1-4cdb-9a7b-45ab5a87f937",
-          "clOrdID": "cipherStop1793404810625"
-        },
-        {
-          "leg": "stop",
-          "orderID": "cd5237e8-621c-46fd-b3bf-d782f1377d11",
-          "clOrdID": "cipherStop1793492069859"
-        },
-        {
-          "leg": "stop",
-          "orderID": "94fd4005-3f92-4754-b845-734543155fa0",
-          "clOrdID": "cipherStop1793578438724"
-        },
-        {
-          "leg": "stop",
-          "orderID": "aaa97163-fc41-4f10-b63c-9dda163283a6",
-          "clOrdID": "cipherStop1793664798416"
-        },
-        {
-          "leg": "stop",
-          "orderID": "95dd98b4-9ac3-4e57-b5fc-f1f989e69410",
-          "clOrdID": "cipherStop1793751127220"
-        },
-        {
-          "leg": "stop",
-          "orderID": "ebf36800-bf9f-4492-bd90-ae9ad7ba3c0b",
-          "clOrdID": "cipherStop1793837414639"
-        },
-        {
-          "leg": "stop",
-          "orderID": "a1c6a776-fb7c-4a72-bbe9-899711ae54ee",
-          "clOrdID": "cipherStop1793923702329"
-        },
-        {
-          "leg": "stop",
-          "orderID": "813c1020-9b88-444a-b345-bf96bd7d865a",
-          "clOrdID": "cipherStop1794009732763"
-        },
-        {
-          "leg": "stop",
-          "orderID": "b8cd0c24-6d51-4040-844a-2f4ebbb19c9f",
-          "clOrdID": "cipherStop1794096439750"
-        },
-        {
-          "leg": "stop",
-          "orderID": "84dc9bdb-496b-4262-a2a8-c88ddce8acf6",
-          "clOrdID": "cipherStop1794183167380"
-        },
-        {
-          "leg": "stop",
-          "orderID": "49e40507-6d69-4b4d-9ef5-ffc80b936171",
-          "clOrdID": "cipherStop1794271050361"
-        },
-        {
-          "leg": "stop",
-          "orderID": "4d4b3d42-54b8-4b24-8a77-1561e6ed23d7",
-          "clOrdID": "cipherStop1794355777418"
-        },
-        {
-          "leg": "stop",
-          "orderID": "5c0957fe-b5ae-4f0b-ad16-71998534799a",
-          "clOrdID": "cipherStop1794441626518"
-        },
-        {
-          "leg": "stop",
-          "orderID": "cd8be525-3164-479a-84c3-869c854e8e50",
-          "clOrdID": "cipherStop1794528854834"
-        },
-        {
-          "leg": "stop",
-          "orderID": "cc6910aa-f44f-4847-85f3-92aab01e4d5b",
-          "clOrdID": "cipherStop1794615128790"
-        },
-        {
-          "leg": "stop",
-          "orderID": "0bbb277e-18f1-44dd-80cf-0a8fe3a270f7",
-          "clOrdID": "cipherStop1794787259950"
-        },
-        {
-          "leg": "stop",
-          "orderID": "b8ddd609-deb8-4249-85a9-42228d435398",
-          "clOrdID": "cipherStop1794875211844"
-        },
-        {
-          "leg": "stop",
-          "orderID": "e6259b38-6b5b-446c-b049-1f51c9cdb481",
-          "clOrdID": "cipherStop1794962943451"
-        },
-        {
-          "leg": "stop",
-          "orderID": "3a851cee-0fc9-420e-9cbc-f649136c6d77",
-          "clOrdID": "cipherStop1795046568117"
-        },
-        {
-          "leg": "stop",
-          "orderID": "4a83513b-5d04-43d9-ad44-4e93614fc73e",
-          "clOrdID": "cipherStop1795306254655"
-        }
-      ],
-      "stop": {
-        "px": 0.4139763338535938,
-        "sentPx": 0.41398,
-        "qty": 507,
-        "orderID": "4a83513b-5d04-43d9-ad44-4e93614fc73e",
-        "clOrdID": "cipherStop1795306254655",
-        "at": 1795306255051,
-        "source": "placed",
-        "checkedAt": 1796246712900,
-        "venueStatus": "Canceled"
-      }
-    },
     "LTC|short": {
       "symbol": "LTCUSDT",
       "posSide": "Short",
@@ -58352,7 +58593,7 @@
         "clOrdID": "cipherTarget1793048579680",
         "at": 1793048580109,
         "source": "placed",
-        "checkedAt": 1796244013840
+        "checkedAt": 1796322615629
       }
     },
     "SOL|long": {
@@ -58367,7 +58608,7 @@
         "clOrdID": "cipherStop1793137989808",
         "at": 1793137990265,
         "source": "placed",
-        "checkedAt": 1796244014228
+        "checkedAt": 1796322616272
       },
       "history": [
         {
@@ -58451,45 +58692,6 @@
         "venueStatus": "New"
       }
     },
-    "AVAX|long": {
-      "symbol": "AVAXUSDT",
-      "posSide": "Long",
-      "since": 1795392808361,
-      "stop": {
-        "px": 5.875048722348486,
-        "sentPx": 5.875,
-        "qty": 12.3,
-        "orderID": "0815dee8-25a8-4312-ba4b-ba7772d0fb1e",
-        "clOrdID": "cipherStop1795393712061",
-        "at": 1795393712407,
-        "source": "placed",
-        "checkedAt": 1796244916362,
-        "venueStatus": "Untriggered"
-      },
-      "history": [
-        {
-          "leg": "stop",
-          "orderID": "0815dee8-25a8-4312-ba4b-ba7772d0fb1e",
-          "clOrdID": "cipherStop1795393712061"
-        },
-        {
-          "leg": "target",
-          "orderID": "fa200b7d-f419-4371-888f-f9ce5aae8460",
-          "clOrdID": "cipherTarget1795393712416"
-        }
-      ],
-      "target": {
-        "px": 8.513890374715906,
-        "sentPx": 8.5139,
-        "qty": 12.3,
-        "orderID": "fa200b7d-f419-4371-888f-f9ce5aae8460",
-        "clOrdID": "cipherTarget1795393712416",
-        "at": 1795393712739,
-        "source": "placed",
-        "checkedAt": 1796244916723,
-        "venueStatus": "New"
-      }
-    },
     "BNB|long": {
       "symbol": "BNBUSDT",
       "posSide": "Long",
@@ -58568,45 +58770,6 @@
         "venueStatus": "New"
       }
     },
-    "FIL|long": {
-      "symbol": "FILUSDT",
-      "posSide": "Long",
-      "since": 1796053152689,
-      "stop": {
-        "px": 0.4836601611452847,
-        "sentPx": 0.48366,
-        "qty": 296,
-        "orderID": "c864dc76-57d9-4878-ba88-3438f8794ef8",
-        "clOrdID": "cipherStop1796054046391",
-        "at": 1796054046788,
-        "source": "placed",
-        "checkedAt": 1796245814035,
-        "venueStatus": "Untriggered"
-      },
-      "history": [
-        {
-          "leg": "stop",
-          "orderID": "c864dc76-57d9-4878-ba88-3438f8794ef8",
-          "clOrdID": "cipherStop1796054046391"
-        },
-        {
-          "leg": "target",
-          "orderID": "1217f1ca-2d72-4e2e-9379-50e68d3ecdf1",
-          "clOrdID": "cipherTarget1796054046801"
-        }
-      ],
-      "target": {
-        "px": 0.5936396374231093,
-        "sentPx": 0.59364,
-        "qty": 296,
-        "orderID": "1217f1ca-2d72-4e2e-9379-50e68d3ecdf1",
-        "clOrdID": "cipherTarget1796054046801",
-        "at": 1796054047212,
-        "source": "placed",
-        "checkedAt": 1796245814409,
-        "venueStatus": "New"
-      }
-    },
     "FIL|long#1795996672374": {
       "symbol": "FILUSDT",
       "posSide": "Long",
@@ -58644,29 +58807,241 @@
         "checkedAt": 1796049558393
       },
       "pulled": 1796053117185
+    },
+    "ATOM|long": {
+      "symbol": "ATOMUSDT",
+      "posSide": "Long",
+      "since": 1796322608451,
+      "stop": {
+        "px": 1.1092401842351032,
+        "sentPx": 1.1092,
+        "qty": 449,
+        "orderID": "0040188c-51d5-4f9f-aee0-af499bb15f79",
+        "clOrdID": "cipherStop1796322612242",
+        "at": 1796322612570,
+        "source": "placed",
+        "checkedAt": 1796322613789
+      },
+      "history": [
+        {
+          "leg": "stop",
+          "orderID": "0040188c-51d5-4f9f-aee0-af499bb15f79",
+          "clOrdID": "cipherStop1796322612242"
+        },
+        {
+          "leg": "target",
+          "orderID": "a9acd08d-bd4a-423e-ae75-46db0e633673",
+          "clOrdID": "cipherTarget1796322612580"
+        }
+      ],
+      "target": {
+        "px": 1.2709595854710178,
+        "sentPx": 1.271,
+        "qty": 449,
+        "orderID": "a9acd08d-bd4a-423e-ae75-46db0e633673",
+        "clOrdID": "cipherTarget1796322612580",
+        "at": 1796322612751,
+        "source": "placed",
+        "checkedAt": 1796322614697
+      }
     }
   },
   "cipher_protect_check": {
-    "at": "2026-12-02T21:25:13.383Z",
+    "at": "2026-12-03T18:30:16.273Z",
     "checks": [
-      "SOL|long target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
-      "APT|short target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
-      "APT|short stop: Canceled",
-      "LTC|short stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})"
+      "ATOM|long stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
+      "ATOM|long target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
+      "LTC|short target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
+      "SOL|long stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})"
     ]
   },
   "cipher_health": {
-    "at": "2026-12-02T21:25:16.447Z",
-    "status": "OK",
+    "at": "2026-12-03T18:30:27.379Z",
+    "status": "WARN",
     "mode": "armed",
-    "positions": 8,
-    "stops": 8,
-    "targets": 8,
+    "positions": 6,
+    "stops": 6,
+    "targets": 6,
     "operatorLegs": 0,
-    "gapMin": 15,
-    "problems": []
+    "gapMin": 1265,
+    "problems": [
+      "some closes have no venue fill yet (retrying; not counted until found)",
+      "1265 min since the previous run (expected ≤ 45)"
+    ]
   },
-  "cipher_fill_pending": [],
+  "cipher_fill_pending": [
+    {
+      "r": {
+        "coin": "APT",
+        "dir": "short",
+        "size": 507,
+        "book": "fast",
+        "plan": {
+          "entry": 0.3812,
+          "stop": 0.4215287975263051,
+          "target": 0.2904602055658134
+        },
+        "since": 1788435411143,
+        "avgEntry": 0.925359566,
+        "adopted": 1796246705179,
+        "lastSeen": 1796246713434,
+        "how": "closed_by_hand",
+        "outcome": "unattributed",
+        "klass": "execution_artifact",
+        "execution": "closed_off_plan",
+        "why": "closed at neither the stop nor the target — was in profit when we looked. Not the bot's exit, so it grades nothing.",
+        "countsForStreak": false,
+        "countsForStats": false,
+        "exit": 0.3695,
+        "gradedOn": "reference"
+      },
+      "reg": {
+        "symbol": "APTUSDT",
+        "posSide": "Short",
+        "since": 1788435411143,
+        "target": {
+          "px": 0.5680555849290321,
+          "sentPx": 0.56806,
+          "orderID": "29124f44-75b8-48d5-b4cd-7d5dc3cf546a",
+          "clOrdID": "cipherTarget1793048578269",
+          "at": 1793048578497,
+          "source": "placed",
+          "checkedAt": 1796246712414
+        },
+        "history": [
+          {
+            "leg": "stop",
+            "orderID": "d62f0350-baae-41cd-a57f-e78c93d6ba38",
+            "clOrdID": "cipherStop1793128993255"
+          },
+          {
+            "leg": "stop",
+            "orderID": "904c7cdd-5f21-41db-b5ef-a32fe7b3db27",
+            "clOrdID": "cipherStop1793146196700"
+          },
+          {
+            "leg": "stop",
+            "orderID": "2f2bafe9-c987-4a40-bade-667285dacc99",
+            "clOrdID": "cipherStop1793232248180"
+          },
+          {
+            "leg": "stop",
+            "orderID": "03343ae7-e5f1-4cdb-9a7b-45ab5a87f937",
+            "clOrdID": "cipherStop1793404810625"
+          },
+          {
+            "leg": "stop",
+            "orderID": "cd5237e8-621c-46fd-b3bf-d782f1377d11",
+            "clOrdID": "cipherStop1793492069859"
+          },
+          {
+            "leg": "stop",
+            "orderID": "94fd4005-3f92-4754-b845-734543155fa0",
+            "clOrdID": "cipherStop1793578438724"
+          },
+          {
+            "leg": "stop",
+            "orderID": "aaa97163-fc41-4f10-b63c-9dda163283a6",
+            "clOrdID": "cipherStop1793664798416"
+          },
+          {
+            "leg": "stop",
+            "orderID": "95dd98b4-9ac3-4e57-b5fc-f1f989e69410",
+            "clOrdID": "cipherStop1793751127220"
+          },
+          {
+            "leg": "stop",
+            "orderID": "ebf36800-bf9f-4492-bd90-ae9ad7ba3c0b",
+            "clOrdID": "cipherStop1793837414639"
+          },
+          {
+            "leg": "stop",
+            "orderID": "a1c6a776-fb7c-4a72-bbe9-899711ae54ee",
+            "clOrdID": "cipherStop1793923702329"
+          },
+          {
+            "leg": "stop",
+            "orderID": "813c1020-9b88-444a-b345-bf96bd7d865a",
+            "clOrdID": "cipherStop1794009732763"
+          },
+          {
+            "leg": "stop",
+            "orderID": "b8cd0c24-6d51-4040-844a-2f4ebbb19c9f",
+            "clOrdID": "cipherStop1794096439750"
+          },
+          {
+            "leg": "stop",
+            "orderID": "84dc9bdb-496b-4262-a2a8-c88ddce8acf6",
+            "clOrdID": "cipherStop1794183167380"
+          },
+          {
+            "leg": "stop",
+            "orderID": "49e40507-6d69-4b4d-9ef5-ffc80b936171",
+            "clOrdID": "cipherStop1794271050361"
+          },
+          {
+            "leg": "stop",
+            "orderID": "4d4b3d42-54b8-4b24-8a77-1561e6ed23d7",
+            "clOrdID": "cipherStop1794355777418"
+          },
+          {
+            "leg": "stop",
+            "orderID": "5c0957fe-b5ae-4f0b-ad16-71998534799a",
+            "clOrdID": "cipherStop1794441626518"
+          },
+          {
+            "leg": "stop",
+            "orderID": "cd8be525-3164-479a-84c3-869c854e8e50",
+            "clOrdID": "cipherStop1794528854834"
+          },
+          {
+            "leg": "stop",
+            "orderID": "cc6910aa-f44f-4847-85f3-92aab01e4d5b",
+            "clOrdID": "cipherStop1794615128790"
+          },
+          {
+            "leg": "stop",
+            "orderID": "0bbb277e-18f1-44dd-80cf-0a8fe3a270f7",
+            "clOrdID": "cipherStop1794787259950"
+          },
+          {
+            "leg": "stop",
+            "orderID": "b8ddd609-deb8-4249-85a9-42228d435398",
+            "clOrdID": "cipherStop1794875211844"
+          },
+          {
+            "leg": "stop",
+            "orderID": "e6259b38-6b5b-446c-b049-1f51c9cdb481",
+            "clOrdID": "cipherStop1794962943451"
+          },
+          {
+            "leg": "stop",
+            "orderID": "3a851cee-0fc9-420e-9cbc-f649136c6d77",
+            "clOrdID": "cipherStop1795046568117"
+          },
+          {
+            "leg": "stop",
+            "orderID": "4a83513b-5d04-43d9-ad44-4e93614fc73e",
+            "clOrdID": "cipherStop1795306254655"
+          }
+        ],
+        "stop": {
+          "px": 0.4139763338535938,
+          "sentPx": 0.41398,
+          "qty": 507,
+          "orderID": "4a83513b-5d04-43d9-ad44-4e93614fc73e",
+          "clOrdID": "cipherStop1795306254655",
+          "at": 1795306255051,
+          "source": "placed",
+          "checkedAt": 1796246712900,
+          "venueStatus": "Canceled"
+        },
+        "pulled": 1796322579724
+      },
+      "tries": 1,
+      "firstAt": 1796322617401
+    }
+  ],
   "cipher_operator_hold": {},
   "cipher_ledger_relabel": {
     "rev": "2026-10-27-no-fill",
