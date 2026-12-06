@@ -1,6 +1,33 @@
 {
-  "cipher_cursor": 2,
+  "cipher_cursor": 0,
   "cipher_log": [
+    {
+      "at": "2026-12-06T02:21:21.783Z",
+      "coin": "DOT",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "already holding DOT in the fast book"
+    },
+    {
+      "at": "2026-12-06T02:21:21.046Z",
+      "coin": "ARB",
+      "dir": "short",
+      "skipped": "signal too weak — divergence on 15m (quality 4.5 < 5)"
+    },
+    {
+      "at": "2026-12-06T02:21:20.907Z",
+      "coin": "ADA",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-06T02:21:16.404Z",
+      "result": "EXPIRE FAILED",
+      "skipped": "2 order(s) past the 8h expiry did not cancel: TRX long (17h), LTC long (13h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
+    },
     {
       "at": "2026-12-06T02:06:18.102Z",
       "coin": "POL",
@@ -3705,53 +3732,6 @@
       "trend": "down",
       "zone": null,
       "skipped": "CIRCUIT BREAKER — 3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
-    },
-    {
-      "at": "2026-12-05T18:41:54.097Z",
-      "coin": "AAVE",
-      "dir": "long",
-      "entry": 72.49,
-      "sl": 69.74566703445961,
-      "tp1": 75.23433296554037,
-      "tp2": 78.66474917246585,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "down",
-      "zone": null,
-      "skipped": "CIRCUIT BREAKER — 3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
-    },
-    {
-      "at": "2026-12-05T18:41:53.846Z",
-      "coin": "FIL",
-      "dir": "long",
-      "entry": 0.3817,
-      "sl": 0.35209588276054005,
-      "tp1": 0.4113041172394599,
-      "tp2": 0.44830926378878483,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "down",
-      "zone": null,
-      "skipped": "CIRCUIT BREAKER — 3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
-    },
-    {
-      "at": "2026-12-05T18:41:53.660Z",
-      "coin": "ARB",
-      "dir": "long",
-      "entry": 0.10146,
-      "sl": 0.08798572671379386,
-      "tp1": 0.11493427328620613,
-      "tp2": 0.1317771148939638,
-      "score": 6,
-      "stopKind": "swing10",
-      "trend": "down",
-      "zone": null,
-      "skipped": "CIRCUIT BREAKER — 3 consecutive losing trades — pausing new entries 12h to stop re-asking a market that keeps saying no"
-    },
-    {
-      "at": "2026-12-05T18:41:49.096Z",
-      "result": "EXPIRE FAILED",
-      "skipped": "1 order(s) past the 8h expiry did not cancel: TRX long (9h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
     }
   ],
   "cipher_fired": {
@@ -3759,13 +3739,13 @@
     "BTC|long|2026-12-06": 1796520077211
   },
   "cipher_heartbeat": {
-    "at": "2026-12-06T02:06:43.911Z",
+    "at": "2026-12-06T02:21:47.927Z",
     "scanned": 20,
-    "candidates": 7,
+    "candidates": 3,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 43363
+    "ms": 47111
   },
   "cipher_attempts": {
     "APT|long|2026-12-06": 1,
@@ -16651,7 +16631,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "30m"
         },
         {
           "at": 1796508723830,
@@ -16672,7 +16653,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "30m"
         },
         {
           "at": 1796508724339,
@@ -44914,7 +44896,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796522798402,
+        "at": 1796523701692,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -44922,7 +44904,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796522802004
+      "lastSeen": 1796523706401
     },
     "BTC|long": {
       "coin": "BTC",
@@ -44939,7 +44921,7 @@
       "setup": "divergence",
       "setupTf": "4H",
       "quality": 6.5,
-      "lastSeen": 1796522802004
+      "lastSeen": 1796523706401
     },
     "LTC|short": {
       "coin": "LTC",
@@ -44954,7 +44936,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796522802004
+      "lastSeen": 1796523706401
     },
     "UNI|long": {
       "coin": "UNI",
@@ -44971,7 +44953,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796522802004
+      "lastSeen": 1796523706401
     },
     "DOT|long": {
       "coin": "DOT",
@@ -44988,7 +44970,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796522802004
+      "lastSeen": 1796523706401
     }
   },
   "cipher_books": {
@@ -45065,29 +45047,29 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796522802801
+      "checkedAt": 1796523706852
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
     "exec": "armed",
     "flips": {
       "5m": {
-        "units": 0.6014264209185616,
-        "cash": 0,
+        "units": 0,
+        "cash": 26216.98385785749,
         "trips": 3032,
-        "sells": 3032,
-        "lastT": 1796522700000,
+        "sells": 3033,
+        "lastT": 1796523600000,
         "startUnits": 1,
-        "unitsNow": 0.60142642,
-        "gainPct": -39.86,
-        "holding": true
+        "unitsNow": 0.60129456,
+        "gainPct": -39.87,
+        "holding": false
       },
       "15m": {
         "units": 0.9963554254821246,
         "cash": 0,
         "trips": 1070,
         "sells": 1070,
-        "lastT": 1796521500000,
+        "lastT": 1796522400000,
         "startUnits": 1,
         "unitsNow": 0.99635543,
         "gainPct": -0.36,
@@ -61205,7 +61187,7 @@
         "clOrdID": "cipherTarget1793048579680",
         "at": 1793048580109,
         "source": "placed",
-        "checkedAt": 1796521904579
+        "checkedAt": 1796523705878
       }
     },
     "SOL|long": {
@@ -61220,7 +61202,7 @@
         "clOrdID": "cipherStop1793137989808",
         "at": 1793137990265,
         "source": "placed",
-        "checkedAt": 1796521905223
+        "checkedAt": 1796523706358
       },
       "history": [
         {
@@ -61334,7 +61316,7 @@
         "clOrdID": "cipherStop1796465080165",
         "at": 1796465080337,
         "source": "placed",
-        "checkedAt": 1796521005379,
+        "checkedAt": 1796523704845,
         "venueStatus": "Untriggered"
       },
       "history": [
@@ -61357,7 +61339,7 @@
         "clOrdID": "cipherTarget1796465080349",
         "at": 1796465080676,
         "source": "placed",
-        "checkedAt": 1796521005626,
+        "checkedAt": 1796523705332,
         "venueStatus": "New"
       }
     },
@@ -61402,16 +61384,16 @@
     }
   },
   "cipher_protect_check": {
-    "at": "2026-12-06T02:06:41.962Z",
+    "at": "2026-12-06T02:21:46.358Z",
     "checks": [
-      "UNI|long stop: Untriggered",
-      "UNI|long target: New",
-      "BTC|long stop: Untriggered",
-      "BTC|long target: New"
+      "DOT|long stop: Untriggered",
+      "DOT|long target: New",
+      "LTC|short target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
+      "SOL|long stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})"
     ]
   },
   "cipher_health": {
-    "at": "2026-12-06T02:06:43.901Z",
+    "at": "2026-12-06T02:21:47.917Z",
     "status": "OK",
     "mode": "armed",
     "positions": 5,
