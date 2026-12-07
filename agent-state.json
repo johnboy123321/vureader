@@ -1,6 +1,87 @@
 {
-  "cipher_cursor": 10,
+  "cipher_cursor": 8,
   "cipher_log": [
+    {
+      "at": "2026-12-07T20:53:03.768Z",
+      "coin": "TRX",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:53:03.525Z",
+      "coin": "DOGE",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:53:03.397Z",
+      "coin": "NEAR",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:53:02.869Z",
+      "coin": "BTC",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "REFUSED — would open a short against an existing long on BTC in the fast book. This bot does not hedge within a book."
+    },
+    {
+      "at": "2026-12-07T20:53:02.602Z",
+      "coin": "INJ",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-12-07T20:53:02.292Z",
+      "coin": "DOT",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "already holding DOT in the fast book"
+    },
+    {
+      "at": "2026-12-07T20:53:02.157Z",
+      "coin": "AVAX",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:53:01.918Z",
+      "coin": "AAVE",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
+    },
+    {
+      "at": "2026-12-07T20:53:01.789Z",
+      "coin": "ARB",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:53:01.107Z",
+      "coin": "SUI",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:52:58.174Z",
+      "result": "EXPIRE FAILED",
+      "skipped": "3 order(s) past the 8h expiry did not cancel: TRX long (59h), LTC long (56h), ATOM long (12h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
+    },
     {
       "at": "2026-12-07T20:38:06.160Z",
       "coin": "TRX",
@@ -2515,95 +2596,6 @@
         "awayPct": 3.6
       },
       "skipped": "REFUSED — stop only 1.48% from entry — below the 2.2% floor, costs would eat 15% of the risk"
-    },
-    {
-      "at": "2026-12-07T07:55:07.533Z",
-      "coin": "SUI",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 4.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:07.280Z",
-      "coin": "UNI",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:07.097Z",
-      "coin": "LTC",
-      "dir": "short",
-      "entry": 35.15,
-      "sl": 35.984188601878316,
-      "tp1": 34.31581139812168,
-      "tp2": 33.27307564577379,
-      "score": 6,
-      "stopKind": "OB",
-      "trend": "up",
-      "zone": {
-        "src": "OB",
-        "top": 35.92,
-        "bottom": 35.46,
-        "awayPct": 0.88
-      },
-      "result": "SKIPPED (aged out)",
-      "skipped": "SHORT stop 35.984188601878316 vs mark 52.56 (31.54% away, wrong side). Phemex validates the stop against the MARK price, not our planned entry, and would refuse this. Declined here instead so the coin is not burned on an order that was never going to be accepted.",
-      "rejection": {
-        "label": "aged out — the stop is on the wrong side of the live mark",
-        "detail": "SHORT stop 35.984188601878316 vs mark 52.56 (31.54% away, wrong side). Phemex validates the stop against the MARK price, not our planned entry, and would refuse this. Declined here instead so the coin is not burned on an order that was never going to be accepted.",
-        "klass": "execution_artifact",
-        "cause": "cadence",
-        "mark": 52.56,
-        "stop": 35.984188601878316
-      },
-      "countsForStats": false
-    },
-    {
-      "at": "2026-12-07T07:55:06.355Z",
-      "coin": "TRX",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:06.183Z",
-      "coin": "NEAR",
-      "dir": "long",
-      "skipped": "signal too weak — divergence on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:06.007Z",
-      "coin": "DOGE",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:05.788Z",
-      "coin": "XRP",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:05.434Z",
-      "coin": "ETH",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:05.220Z",
-      "coin": "BTC",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:04.865Z",
-      "coin": "OP",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:55:04.682Z",
-      "coin": "AVAX",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 4.5 < 5)"
     }
   ],
   "cipher_fired": {
@@ -2616,13 +2608,13 @@
     "ADA|short|2026-12-07": 1796663280313
   },
   "cipher_heartbeat": {
-    "at": "2026-12-07T20:38:38.601Z",
+    "at": "2026-12-07T20:53:36.454Z",
     "scanned": 20,
-    "candidates": 12,
+    "candidates": 13,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 67293
+    "ms": 64271
   },
   "cipher_attempts": {
     "APT|long|2026-12-07": 1,
@@ -44599,7 +44591,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796675910755,
+        "at": 1796676807675,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -44607,7 +44599,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "ADA|short": {
       "coin": "ADA",
@@ -44624,7 +44616,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "XRP|short": {
       "coin": "XRP",
@@ -44641,7 +44633,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 6,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "BTC|long": {
       "coin": "BTC",
@@ -44658,7 +44650,7 @@
       "setup": "divergence",
       "setupTf": "4H",
       "quality": 6.5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "LTC|short": {
       "coin": "LTC",
@@ -44673,7 +44665,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "UNI|long": {
       "coin": "UNI",
@@ -44690,7 +44682,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "DOT|long": {
       "coin": "DOT",
@@ -44707,7 +44699,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "BNB|short": {
       "coin": "BNB",
@@ -44724,7 +44716,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     },
     "LINK|short": {
       "coin": "LINK",
@@ -44742,7 +44734,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796675916665
+      "lastSeen": 1796676814581
     }
   },
   "cipher_books": {
@@ -44855,7 +44847,7 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796675917301
+      "checkedAt": 1796676815031
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
@@ -44866,10 +44858,10 @@
         "cash": 27200.28272323644,
         "trips": 3081,
         "sells": 3082,
-        "lastT": 1796675700000,
+        "lastT": 1796676600000,
         "startUnits": 1,
-        "unitsNow": 0.57018155,
-        "gainPct": -42.98,
+        "unitsNow": 0.57166149,
+        "gainPct": -42.83,
         "holding": false
       },
       "15m": {
@@ -44877,10 +44869,10 @@
         "cash": 46471.871865584726,
         "trips": 1085,
         "sells": 1086,
-        "lastT": 1796674500000,
+        "lastT": 1796675400000,
         "startUnits": 1,
-        "unitsNow": 0.97463312,
-        "gainPct": -2.54,
+        "unitsNow": 0.97554563,
+        "gainPct": -2.45,
         "holding": false
       },
       "30m": {
@@ -61326,7 +61318,7 @@
         "clOrdID": "cipherStop1793048579453",
         "at": 1793048579673,
         "source": "placed",
-        "checkedAt": 1796672311130,
+        "checkedAt": 1796676813749,
         "venueStatus": "Untriggered"
       },
       "target": {
@@ -61373,7 +61365,7 @@
         "clOrdID": "cipherTarget1793137990273",
         "at": 1793137990718,
         "source": "placed",
-        "checkedAt": 1796672310875
+        "checkedAt": 1796676813311
       }
     },
     "FIL|long#1795996672374": {
@@ -61426,7 +61418,7 @@
         "clOrdID": "cipherStop1796465078559",
         "at": 1796465078884,
         "source": "placed",
-        "checkedAt": 1796673208999,
+        "checkedAt": 1796676814181,
         "venueStatus": "Untriggered"
       },
       "history": [
@@ -61449,7 +61441,7 @@
         "clOrdID": "cipherTarget1796465078896",
         "at": 1796465079220,
         "source": "placed",
-        "checkedAt": 1796673209271,
+        "checkedAt": 1796676814540,
         "venueStatus": "New"
       }
     },
@@ -61689,16 +61681,16 @@
     }
   },
   "cipher_protect_check": {
-    "at": "2026-12-07T20:38:36.589Z",
+    "at": "2026-12-07T20:53:34.540Z",
     "checks": [
-      "LTC|short target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
-      "SOL|long stop: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
-      "ADA|short stop: Untriggered",
-      "ADA|short target: New"
+      "SOL|long target: unreadable (http 200 {\"code\":0,\"msg\":\"OK\",\"data\":{\"rows\":[]}})",
+      "LTC|short stop: Untriggered",
+      "UNI|long stop: Untriggered",
+      "UNI|long target: New"
     ]
   },
   "cipher_health": {
-    "at": "2026-12-07T20:38:38.590Z",
+    "at": "2026-12-07T20:53:36.209Z",
     "status": "OK",
     "mode": "armed",
     "positions": 9,
