@@ -1,6 +1,79 @@
 {
-  "cipher_cursor": 16,
+  "cipher_cursor": 14,
   "cipher_log": [
+    {
+      "at": "2026-12-07T20:08:22.920Z",
+      "shadow": "insight_scan",
+      "result": "EVIDENCE",
+      "skipped": "stable insights now: quality=q5-6 0.254R over 158; timeframe=1H 0.378R over 125; quality=q6+ -0.51R over 73; timeframe=1D -1R over 55. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2026-12-07T20:07:59.901Z",
+      "coin": "SUI",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:07:59.354Z",
+      "coin": "TRX",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:07:59.054Z",
+      "coin": "DOGE",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:07:58.924Z",
+      "coin": "NEAR",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 long positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:07:58.228Z",
+      "coin": "BTC",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "REFUSED — would open a short against an existing long on BTC in the fast book. This bot does not hedge within a book."
+    },
+    {
+      "at": "2026-12-07T20:07:57.981Z",
+      "coin": "INJ",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-12-07T20:07:57.602Z",
+      "coin": "DOT",
+      "dir": "long",
+      "book": "fast",
+      "score": 6,
+      "skipped": "already holding DOT in the fast book"
+    },
+    {
+      "at": "2026-12-07T20:07:57.396Z",
+      "coin": "AVAX",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "correlation guard — already 4 short positions in the fast book (max 4)"
+    },
+    {
+      "at": "2026-12-07T20:07:54.226Z",
+      "result": "EXPIRE FAILED",
+      "skipped": "3 order(s) past the 8h expiry did not cancel: TRX long (58h), LTC long (55h), ATOM long (11h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
+    },
     {
       "at": "2026-12-07T19:52:58.923Z",
       "coin": "BCH",
@@ -2550,88 +2623,6 @@
         "awayPct": 3.6
       },
       "skipped": "REFUSED — stop only 1.48% from entry — below the 2.2% floor, costs would eat 15% of the risk"
-    },
-    {
-      "at": "2026-12-07T07:25:07.394Z",
-      "coin": "SUI",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:07.209Z",
-      "coin": "UNI",
-      "dir": "short",
-      "skipped": "signal too weak — divergence on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:06.839Z",
-      "coin": "LTC",
-      "dir": "short",
-      "entry": 35.16,
-      "sl": 35.98601080203702,
-      "tp1": 34.33398919796297,
-      "tp2": 33.30147569541669,
-      "score": 6,
-      "stopKind": "OB",
-      "trend": "up",
-      "zone": {
-        "src": "OB",
-        "top": 35.92,
-        "bottom": 35.46,
-        "awayPct": 0.85
-      },
-      "result": "SKIPPED (aged out)",
-      "skipped": "SHORT stop 35.98601080203702 vs mark 52.56 (31.53% away, wrong side). Phemex validates the stop against the MARK price, not our planned entry, and would refuse this. Declined here instead so the coin is not burned on an order that was never going to be accepted.",
-      "rejection": {
-        "label": "aged out — the stop is on the wrong side of the live mark",
-        "detail": "SHORT stop 35.98601080203702 vs mark 52.56 (31.53% away, wrong side). Phemex validates the stop against the MARK price, not our planned entry, and would refuse this. Declined here instead so the coin is not burned on an order that was never going to be accepted.",
-        "klass": "execution_artifact",
-        "cause": "cadence",
-        "mark": 52.56,
-        "stop": 35.98601080203702
-      },
-      "countsForStats": false
-    },
-    {
-      "at": "2026-12-07T07:25:05.985Z",
-      "coin": "TRX",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:05.785Z",
-      "coin": "NEAR",
-      "dir": "long",
-      "skipped": "signal too weak — divergence on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:05.598Z",
-      "coin": "DOGE",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:04.778Z",
-      "coin": "BTC",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:25:00.662Z",
-      "result": "EXPIRE FAILED",
-      "skipped": "2 order(s) past the 8h expiry did not cancel: TRX long (46h), LTC long (42h). Reason: phemex http 400 code 10500 Missing required parameter,Required query parameter 'posSide' is not present.. Left resting; will retry next run."
-    },
-    {
-      "at": "2026-12-07T07:10:09.148Z",
-      "coin": "AVAX",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-07T07:10:08.760Z",
-      "coin": "OP",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
     }
   ],
   "cipher_fired": {
@@ -2644,13 +2635,13 @@
     "ADA|short|2026-12-07": 1796663280313
   },
   "cipher_heartbeat": {
-    "at": "2026-12-07T19:53:31.547Z",
+    "at": "2026-12-07T20:08:30.773Z",
     "scanned": 20,
-    "candidates": 9,
+    "candidates": 11,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 59710
+    "ms": 59200
   },
   "cipher_attempts": {
     "APT|long|2026-12-07": 1,
@@ -2664,163 +2655,6 @@
   "cipher_shadow": {
     "rank_vs_threshold": {
       "records": [
-        {
-          "at": 1795568738538,
-          "arm": "variant",
-          "coin": "APT",
-          "dir": "long",
-          "tf": "1D",
-          "entry": 0.365,
-          "stop": 0.32454106809159167,
-          "target": 0.4560325967939187,
-          "quality": 7,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.045,
-          "regDist": -17.1,
-          "breadth": 0.06,
-          "crowd": -1.8,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "4H",
-          "R2": -1,
-          "how2": "stop",
-          "gtf2": "1H"
-        },
-        {
-          "at": 1795590133735,
-          "arm": "baseline",
-          "coin": "ARB",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.11054,
-          "stop": 0.1080440768684415,
-          "target": 0.11615582704600662,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.091,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": -1,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "30m"
-        },
-        {
-          "at": 1795622215486,
-          "arm": "baseline",
-          "coin": "LINK",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 8.657,
-          "stop": 8.43883192469972,
-          "target": 9.147878169425631,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.955,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": -0.87,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": 2.25,
-          "gtf": "30m"
-        },
-        {
-          "at": 1795623118536,
-          "arm": "baseline",
-          "coin": "DOGE",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.0534,
-          "stop": 0.05203119475918001,
-          "target": 0.05647981179184498,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.591,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": -1.52,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": 2.25,
-          "gtf": "30m"
-        },
-        {
-          "at": 1795623119271,
-          "arm": "baseline",
-          "coin": "ADA",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 0.139,
-          "stop": 0.13512488492030894,
-          "target": 0.14771900892930492,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.818,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": -1.21,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": 2.25,
-          "gtf": "30m"
-        },
-        {
-          "at": 1795623119752,
-          "arm": "baseline",
-          "coin": "LINK",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 8.648,
-          "stop": 8.437254644384097,
-          "target": 9.122177050135779,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0.955,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": null,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": 2.25,
-          "gtf": "30m"
-        },
-        {
-          "at": 1795623121047,
-          "arm": "baseline",
-          "coin": "INJ",
-          "dir": "long",
-          "tf": "1H",
-          "entry": 5.68,
-          "stop": 5.5318115262439695,
-          "target": 6.013424065951067,
-          "quality": 5,
-          "note": "rollover",
-          "reg": "bear",
-          "rs": 0,
-          "regDist": -17.1,
-          "breadth": 0.05,
-          "crowd": 1.07,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": 2.25,
-          "gtf": "30m"
-        },
         {
           "at": 1795624016155,
           "arm": "baseline",
@@ -15950,6 +15784,153 @@
           "crowdBox": null,
           "crowdSrc": null,
           "R": null
+        },
+        {
+          "at": 1796674081350,
+          "arm": "baseline",
+          "coin": "XRP",
+          "dir": "short",
+          "tf": "1H",
+          "entry": 0.7889,
+          "stop": 0.8179811539190007,
+          "target": 0.7234674036822485,
+          "quality": 5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.857,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": 0.44,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674081601,
+          "arm": "baseline",
+          "coin": "NEAR",
+          "dir": "long",
+          "tf": "1H",
+          "entry": 2.834,
+          "stop": 2.7692609249981275,
+          "target": 2.9796629187542134,
+          "quality": 5,
+          "note": "rollover",
+          "reg": "bear",
+          "rs": 0.952,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": 1.33,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674081853,
+          "arm": "baseline",
+          "coin": "DOGE",
+          "dir": "short",
+          "tf": "1H",
+          "entry": 0.04909,
+          "stop": 0.050663261204473266,
+          "target": 0.04555016228993516,
+          "quality": 5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.667,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": 1.18,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674082094,
+          "arm": "baseline",
+          "coin": "BNB",
+          "dir": "short",
+          "tf": "1H",
+          "entry": 451.54,
+          "stop": 464.4520780599384,
+          "target": 422.48782436513864,
+          "quality": 5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.762,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": 0.75,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674082585,
+          "arm": "baseline",
+          "coin": "ADA",
+          "dir": "short",
+          "tf": "1H",
+          "entry": 0.1293,
+          "stop": 0.1327233360359528,
+          "target": 0.12159749391910621,
+          "quality": 5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.286,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": 1.03,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674083070,
+          "arm": "variant",
+          "coin": "AVAX",
+          "dir": "short",
+          "tf": "1H",
+          "entry": 5.639,
+          "stop": 5.793804896833647,
+          "target": 5.290688982124295,
+          "quality": 5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.333,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": null,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
+        },
+        {
+          "at": 1796674083336,
+          "arm": "variant",
+          "coin": "DOT",
+          "dir": "long",
+          "tf": "1H",
+          "entry": 0.5226,
+          "stop": 0.5062600514626937,
+          "target": 0.559364884208939,
+          "quality": 5,
+          "note": "rollover",
+          "reg": "bear",
+          "rs": 0.286,
+          "regDist": -34.4,
+          "breadth": 0.05,
+          "crowd": null,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
         }
       ],
       "promoted": false,
@@ -16811,10 +16792,9 @@
           ]
         },
         "bars40": {
-          "sum": -350.111426502204,
-          "n": 2442,
+          "sum": -348.9686810837647,
+          "n": 2443,
           "seen": [
-            "AAVE1794937727345",
             "AAVE1794938625155",
             "AAVE1794942226510",
             "UNI1794945830530",
@@ -17413,16 +17393,14 @@
             "SOL1796585497061",
             "LINK1796512323242",
             "ETH1796512324859",
-            "LINK1796518281678"
+            "LINK1796518281678",
+            "ETH1796525481455"
           ]
         },
         "bars60": {
-          "sum": -309.8073133784383,
-          "n": 2417,
+          "sum": -308.5007846630974,
+          "n": 2420,
           "seen": [
-            "BTC1794719031302",
-            "SOL1794701839656",
-            "INJ1794937727763",
             "INJ1794938625569",
             "INJ1794942226882",
             "INJ1794949426806",
@@ -18019,7 +17997,10 @@
             "LINK1796447306322",
             "SOL1796447304520",
             "DOT1796447307762",
-            "AVAX1796447307478"
+            "AVAX1796447307478",
+            "SOL1796450905462",
+            "DOT1796450904118",
+            "AVAX1796450903843"
           ]
         }
       },
@@ -38952,9 +38933,55 @@
               "stable": true
             }
           ]
+        },
+        {
+          "at": 1796674102920,
+          "changed": "evidence",
+          "stable": [
+            {
+              "feature": "quality",
+              "bucket": "q5-6",
+              "n": 158,
+              "spanH": 280.7,
+              "meanR": 0.254,
+              "firstHalf": 0.316,
+              "secondHalf": 0.193,
+              "stable": true
+            },
+            {
+              "feature": "timeframe",
+              "bucket": "1H",
+              "n": 125,
+              "spanH": 280.7,
+              "meanR": 0.378,
+              "firstHalf": 0.519,
+              "secondHalf": 0.238,
+              "stable": true
+            },
+            {
+              "feature": "quality",
+              "bucket": "q6+",
+              "n": 73,
+              "spanH": 267.5,
+              "meanR": -0.51,
+              "firstHalf": -0.819,
+              "secondHalf": -0.209,
+              "stable": true
+            },
+            {
+              "feature": "timeframe",
+              "bucket": "1D",
+              "n": 55,
+              "spanH": 201.8,
+              "meanR": -1,
+              "firstHalf": -1,
+              "secondHalf": -1,
+              "stable": true
+            }
+          ]
         }
       ],
-      "lastVerdict": "breadth=few above 200D:+,btc-extension=btc <-10% of 200D:+,quality=q5-6:+,quality=q6+:-,timeframe=1D:-,timeframe=1H:+"
+      "lastVerdict": "quality=q5-6:+,quality=q6+:-,timeframe=1D:-,timeframe=1H:+"
     },
     "brain_autopsy": {
       "records": [],
@@ -44594,7 +44621,7 @@
       "setupTf": "4H",
       "quality": 5.5,
       "bookShape": {
-        "at": 1796673204382,
+        "at": 1796674103856,
         "symbol": "SOLUSDT",
         "rows": 1,
         "shape": [
@@ -44602,7 +44629,7 @@
         ],
         "keys": "actionTimeNs,bizError,clOrdID,closedPnlRv,closedSizeRq,cumQtyRq,cumValueRv,displayQtyRq,execInst,execStatus,leavesQtyRq,leavesValueRv,ordStatus,orderID,orderQtyRq,orderType,pegOffsetProportionRr,pegOffsetValueRp,pegPriceType,priceRp,side,slPxRp,stopDirection,stopLossRp,stopPxRp,symbol,takeProfitRp,timeInForce,tpPxRp,transactTimeNs,trigger"
       },
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "ADA|short": {
       "coin": "ADA",
@@ -44619,7 +44646,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "XRP|short": {
       "coin": "XRP",
@@ -44636,7 +44663,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 6,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "BTC|long": {
       "coin": "BTC",
@@ -44653,7 +44680,7 @@
       "setup": "divergence",
       "setupTf": "4H",
       "quality": 6.5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "LTC|short": {
       "coin": "LTC",
@@ -44668,7 +44695,7 @@
       "since": 1790018246556,
       "avgEntry": 53.07,
       "adopted": 1790018246686,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "UNI|long": {
       "coin": "UNI",
@@ -44685,7 +44712,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "DOT|long": {
       "coin": "DOT",
@@ -44702,7 +44729,7 @@
       "setup": "rollover",
       "setupTf": "4H",
       "quality": 5.5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "BNB|short": {
       "coin": "BNB",
@@ -44719,7 +44746,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     },
     "LINK|short": {
       "coin": "LINK",
@@ -44737,7 +44764,7 @@
       "setup": "divergence",
       "setupTf": "1H",
       "quality": 5,
-      "lastSeen": 1796673209857
+      "lastSeen": 1796674109201
     }
   },
   "cipher_books": {
@@ -44850,40 +44877,40 @@
       "baseBalance": 0.00463496,
       "quoteBalance": 4.94469533,
       "exec": "armed",
-      "checkedAt": 1796673210307
+      "checkedAt": 1796674109645
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
     "exec": "armed",
     "flips": {
       "5m": {
-        "units": 0.5736303784387077,
+        "units": 0.5726190016045651,
         "cash": 0,
-        "trips": 3079,
-        "sells": 3079,
-        "lastT": 1796673000000,
+        "trips": 3080,
+        "sells": 3080,
+        "lastT": 1796673900000,
         "startUnits": 1,
-        "unitsNow": 0.57363038,
-        "gainPct": -42.64,
+        "unitsNow": 0.572619,
+        "gainPct": -42.74,
         "holding": true
       },
       "15m": {
-        "units": 0,
-        "cash": 46490.337229859164,
-        "trips": 1084,
+        "units": 0.9753913403933439,
+        "cash": 0,
+        "trips": 1085,
         "sells": 1085,
-        "lastT": 1796671800000,
+        "lastT": 1796672700000,
         "startUnits": 1,
-        "unitsNow": 0.97331591,
-        "gainPct": -2.67,
-        "holding": false
+        "unitsNow": 0.97539134,
+        "gainPct": -2.46,
+        "holding": true
       },
       "30m": {
         "units": 1.019296883730345,
         "cash": 0,
         "trips": 561,
         "sells": 561,
-        "lastT": 1796670000000,
+        "lastT": 1796671800000,
         "startUnits": 1,
         "unitsNow": 1.01929688,
         "gainPct": 1.93,
@@ -44894,7 +44921,7 @@
         "cash": 0,
         "trips": 286,
         "sells": 286,
-        "lastT": 1796666400000,
+        "lastT": 1796670000000,
         "startUnits": 1,
         "unitsNow": 1.35973212,
         "gainPct": 35.97,
@@ -44905,7 +44932,7 @@
         "cash": 0,
         "trips": 117,
         "sells": 117,
-        "lastT": 1796666400000,
+        "lastT": 1796673600000,
         "startUnits": 1,
         "unitsNow": 1.22399127,
         "gainPct": 22.4,
@@ -44916,10 +44943,10 @@
         "cash": 59304.03616230243,
         "trips": 92,
         "sells": 93,
-        "lastT": 1796652000000,
+        "lastT": 1796655600000,
         "startUnits": 1,
-        "unitsNow": 1.24938191,
-        "gainPct": 24.94,
+        "unitsNow": 1.25315192,
+        "gainPct": 25.32,
         "holding": false
       },
       "4H": {
@@ -44927,7 +44954,7 @@
         "cash": 0,
         "trips": 89,
         "sells": 89,
-        "lastT": 1796644800000,
+        "lastT": 1796659200000,
         "startUnits": 1,
         "unitsNow": 1.00404079,
         "gainPct": 0.4,
@@ -61577,7 +61604,7 @@
         "clOrdID": "cipherStop1796661504771",
         "at": 1796661504949,
         "source": "placed",
-        "checkedAt": 1796669610843,
+        "checkedAt": 1796674108386,
         "venueStatus": "Untriggered"
       },
       "history": [
@@ -61600,7 +61627,7 @@
         "clOrdID": "cipherTarget1796661504959",
         "at": 1796661505284,
         "source": "placed",
-        "checkedAt": 1796669611362,
+        "checkedAt": 1796674108601,
         "venueStatus": "New"
       }
     },
@@ -61616,7 +61643,7 @@
         "clOrdID": "cipherStop1796661505899",
         "at": 1796661506224,
         "source": "placed",
-        "checkedAt": 1796670512039,
+        "checkedAt": 1796674108823,
         "venueStatus": "Untriggered"
       },
       "history": [
@@ -61639,7 +61666,7 @@
         "clOrdID": "cipherTarget1796661506234",
         "at": 1796661506406,
         "source": "placed",
-        "checkedAt": 1796670512438,
+        "checkedAt": 1796674109044,
         "venueStatus": "New"
       }
     },
@@ -61684,16 +61711,16 @@
     }
   },
   "cipher_protect_check": {
-    "at": "2026-12-07T19:53:29.795Z",
+    "at": "2026-12-07T20:08:29.044Z",
     "checks": [
-      "UNI|long stop: Untriggered",
-      "UNI|long target: New",
-      "XRP|short stop: Untriggered",
-      "XRP|short target: New"
+      "BNB|short stop: Untriggered",
+      "BNB|short target: New",
+      "LINK|short stop: Untriggered",
+      "LINK|short target: New"
     ]
   },
   "cipher_health": {
-    "at": "2026-12-07T19:53:31.537Z",
+    "at": "2026-12-07T20:08:30.763Z",
     "status": "OK",
     "mode": "armed",
     "positions": 9,
