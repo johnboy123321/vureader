@@ -1,6 +1,59 @@
 {
-  "cipher_cursor": 19,
+  "cipher_cursor": 16,
   "cipher_log": [
+    {
+      "at": "2026-12-24T02:06:59.791Z",
+      "result": "HEALTH FAIL",
+      "skipped": "could not read open positions from Phemex — nothing was placed or protected this run"
+    },
+    {
+      "at": "2026-12-24T02:06:59.716Z",
+      "coin": "BTC",
+      "result": "FLIP UNPLACED",
+      "skipped": "a 1H flip order did not reach the venue (no spot product data for sBTCUSDT — refusing to guess the scales). The strategy's book has been rolled back to match the wallet — nothing was bought or sold. It will retry on the next run."
+    },
+    {
+      "at": "2026-12-24T02:06:59.707Z",
+      "coin": "BTC",
+      "result": "FLIP BUY",
+      "skipped": "1H green dot — bought back with 555.95 USDT at 47112.7, 0.01178873 BTC. Spot order NOT built: no spot product data for sBTCUSDT — refusing to guess the scales"
+    },
+    {
+      "at": "2026-12-24T02:06:58.136Z",
+      "shadow": "insight_scan",
+      "result": "EVIDENCE",
+      "skipped": "stable insights now: direction=long 0.095R over 153; quality=q5-6 0.087R over 129; detector=divergence 0.331R over 93; timeframe=1H 0.195R over 74; direction=short 0.233R over 52; timeframe=1D 0.264R over 36. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2026-12-24T02:06:35.921Z",
+      "coin": "LTC",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
+    },
+    {
+      "at": "2026-12-24T02:06:35.289Z",
+      "coin": "TRX",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
+    },
+    {
+      "at": "2026-12-24T02:06:35.142Z",
+      "coin": "UNI",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
+    },
+    {
+      "at": "2026-12-24T02:06:34.936Z",
+      "coin": "NEAR",
+      "dir": "long",
+      "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
+    },
+    {
+      "at": "2026-12-24T02:06:33.634Z",
+      "coin": "DOT",
+      "dir": "short",
+      "skipped": "signal too weak — divergence on 15m (quality 3.5 < 5)"
+    },
     {
       "at": "2026-12-24T01:51:59.522Z",
       "result": "HEALTH FAIL",
@@ -1761,73 +1814,17 @@
       "at": "2026-12-23T17:28:00.597Z",
       "result": "HEALTH FAIL",
       "skipped": "could not read open positions from Phemex — nothing was placed or protected this run"
-    },
-    {
-      "at": "2026-12-23T17:27:36.259Z",
-      "coin": "SUI",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:36.109Z",
-      "coin": "LTC",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:35.257Z",
-      "coin": "XRP",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:34.910Z",
-      "coin": "ETH",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:34.765Z",
-      "coin": "BTC",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:34.304Z",
-      "coin": "ATOM",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 3.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:34.018Z",
-      "coin": "APT",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
-    },
-    {
-      "at": "2026-12-23T17:27:33.857Z",
-      "coin": "DOT",
-      "dir": "long",
-      "book": "fast",
-      "score": 6,
-      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
-    },
-    {
-      "at": "2026-12-23T17:27:33.700Z",
-      "coin": "AVAX",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 30m (quality 4.0 < 5)"
     }
   ],
   "cipher_fired": {},
   "cipher_heartbeat": {
-    "at": "2026-12-24T01:51:59.530Z",
+    "at": "2026-12-24T02:06:59.800Z",
     "scanned": 20,
     "candidates": 0,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 29503
+    "ms": 30305
   },
   "cipher_attempts": {},
   "cipher_shadow": {
@@ -8409,7 +8406,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 0.853,
+          "gtf": "1H"
         },
         {
           "at": 1797494738727,
@@ -17148,18 +17146,17 @@
       "history": [],
       "arms": {
         "taker": {
-          "sum": -369.9559999999987,
-          "n": 2754
+          "sum": -369.1459999999987,
+          "n": 2755
         },
         "maker": {
-          "sum": -614.492999999995,
-          "n": 2754,
-          "filled": 2392,
+          "sum": -613.6649999999951,
+          "n": 2755,
+          "filled": 2393,
           "missed": 362
         }
       },
       "seen": [
-        "TRX1795481097280",
         "TRX1795568737672",
         "UNI1795721902848",
         "INJ1795829452754",
@@ -17758,7 +17755,8 @@
         "OP1797970163812",
         "NEAR1797970162935",
         "BTC1797480341975",
-        "XRP1797480343093"
+        "XRP1797480343093",
+        "XRP1797494738364"
       ],
       "graderRev": "2026-09-12-window-guard"
     },
@@ -40288,9 +40286,75 @@
               "stable": true
             }
           ]
+        },
+        {
+          "at": 1798078018136,
+          "changed": "evidence",
+          "stable": [
+            {
+              "feature": "direction",
+              "bucket": "long",
+              "n": 153,
+              "spanH": 319.6,
+              "meanR": 0.095,
+              "firstHalf": 0.189,
+              "secondHalf": 0.001,
+              "stable": true
+            },
+            {
+              "feature": "quality",
+              "bucket": "q5-6",
+              "n": 129,
+              "spanH": 319.6,
+              "meanR": 0.087,
+              "firstHalf": 0.043,
+              "secondHalf": 0.131,
+              "stable": true
+            },
+            {
+              "feature": "detector",
+              "bucket": "divergence",
+              "n": 93,
+              "spanH": 319.6,
+              "meanR": 0.331,
+              "firstHalf": 0.632,
+              "secondHalf": 0.037,
+              "stable": true
+            },
+            {
+              "feature": "timeframe",
+              "bucket": "1H",
+              "n": 74,
+              "spanH": 319.6,
+              "meanR": 0.195,
+              "firstHalf": 0.249,
+              "secondHalf": 0.142,
+              "stable": true
+            },
+            {
+              "feature": "direction",
+              "bucket": "short",
+              "n": 52,
+              "spanH": 307.2,
+              "meanR": 0.233,
+              "firstHalf": 0.092,
+              "secondHalf": 0.375,
+              "stable": true
+            },
+            {
+              "feature": "timeframe",
+              "bucket": "1D",
+              "n": 36,
+              "spanH": 258.5,
+              "meanR": 0.264,
+              "firstHalf": 0.444,
+              "secondHalf": 0.083,
+              "stable": true
+            }
+          ]
         }
       ],
-      "lastVerdict": "detector=divergence:+,direction=short:+,quality=q5-6:+,timeframe=1D:+,timeframe=1H:+"
+      "lastVerdict": "detector=divergence:+,direction=long:+,direction=short:+,quality=q5-6:+,timeframe=1D:+,timeframe=1H:+"
     },
     "brain_autopsy": {
       "records": [],
@@ -46413,62 +46477,62 @@
       "baseBalance": null,
       "quoteBalance": null,
       "exec": "armed",
-      "checkedAt": 1798077118286
+      "checkedAt": 1798078018348
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
     "exec": "armed",
     "flips": {
       "5m": {
-        "units": 0,
-        "cash": 26141.254862091508,
-        "trips": 3513,
+        "units": 0.5538094011938094,
+        "cash": 0,
+        "trips": 3514,
         "sells": 3514,
-        "lastT": 1798077000000,
+        "lastT": 1798077900000,
         "startUnits": 1,
-        "unitsNow": 0.55482048,
-        "gainPct": -44.52,
-        "holding": false
+        "unitsNow": 0.5538094,
+        "gainPct": -44.62,
+        "holding": true
       },
       "15m": {
         "units": 1.065913143091704,
         "cash": 0,
         "trips": 1227,
         "sells": 1227,
-        "lastT": 1798075800000,
+        "lastT": 1798076700000,
         "startUnits": 1,
         "unitsNow": 1.06591314,
         "gainPct": 6.59,
         "holding": true
       },
       "30m": {
-        "units": 0,
-        "cash": 49145.55496849177,
-        "trips": 637,
+        "units": 1.0430444532577188,
+        "cash": 0,
+        "trips": 638,
         "sells": 638,
-        "lastT": 1798074000000,
+        "lastT": 1798075800000,
         "startUnits": 1,
-        "unitsNow": 1.04431472,
-        "gainPct": 4.43,
-        "holding": false
+        "unitsNow": 1.04304445,
+        "gainPct": 4.3,
+        "holding": true
       },
       "1H": {
-        "units": 0,
-        "cash": 62071.13983402544,
-        "trips": 330,
+        "units": 1.317371594496644,
+        "cash": 0,
+        "trips": 331,
         "sells": 331,
-        "lastT": 1798070400000,
+        "lastT": 1798074000000,
         "startUnits": 1,
-        "unitsNow": 1.32002781,
-        "gainPct": 32,
-        "holding": false
+        "unitsNow": 1.31737159,
+        "gainPct": 31.74,
+        "holding": true
       },
       "2H": {
         "units": 1.164557948526929,
         "cash": 0,
         "trips": 125,
         "sells": 125,
-        "lastT": 1798070400000,
+        "lastT": 1798077600000,
         "startUnits": 1,
         "unitsNow": 1.16455795,
         "gainPct": 16.46,
@@ -46479,7 +46543,7 @@
         "cash": 0,
         "trips": 106,
         "sells": 106,
-        "lastT": 1798056000000,
+        "lastT": 1798059600000,
         "startUnits": 1,
         "unitsNow": 1.37044145,
         "gainPct": 37.04,
@@ -46514,9 +46578,9 @@
       "armedAt": "2026-12-10T22:24:12.226Z",
       "units": 0,
       "cash": 555.9549985099193,
-      "unitsNow": 0.01182314,
+      "unitsNow": 0.01180053,
       "startUnits": 0.011738096765004112,
-      "gainPct": 0.72,
+      "gainPct": 0.53,
       "holding": false,
       "trips": 0,
       "sells": 0
@@ -46577,8 +46641,8 @@
     "startedAt": "2026-12-10T22:24:12.226Z",
     "armedAt": "2026-12-10T22:24:12.226Z",
     "want": false,
-    "unitsNow": 0.01182314,
-    "gainPct": 0.72,
+    "unitsNow": 0.01180053,
+    "gainPct": 0.53,
     "holding": false
   },
   "cipher_unprotected": [],
@@ -63524,7 +63588,7 @@
     ]
   },
   "cipher_health": {
-    "at": "2026-12-24T01:51:59.512Z",
+    "at": "2026-12-24T02:06:59.782Z",
     "status": "FAIL",
     "mode": "armed",
     "positions": 0,
