@@ -1,6 +1,33 @@
 {
-  "cipher_cursor": 16,
+  "cipher_cursor": 14,
   "cipher_log": [
+    {
+      "at": "2026-12-27T02:39:53.280Z",
+      "result": "HEALTH FAIL",
+      "skipped": "could not read open positions from Phemex — nothing was placed or protected this run"
+    },
+    {
+      "at": "2026-12-27T02:39:21.651Z",
+      "coin": "LTC",
+      "dir": "short",
+      "book": "swing",
+      "score": 6,
+      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
+    },
+    {
+      "at": "2026-12-27T02:39:21.071Z",
+      "coin": "UNI",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
+    },
+    {
+      "at": "2026-12-27T02:39:19.964Z",
+      "coin": "ETH",
+      "dir": "short",
+      "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
+    },
     {
       "at": "2026-12-27T02:24:53.795Z",
       "result": "HEALTH FAIL",
@@ -1840,40 +1867,17 @@
       "coin": "DOGE",
       "dir": "long",
       "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
-    },
-    {
-      "at": "2026-12-26T18:37:17.636Z",
-      "coin": "XRP",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 15m (quality 2.5 < 5)"
-    },
-    {
-      "at": "2026-12-26T18:37:16.672Z",
-      "coin": "OP",
-      "dir": "long",
-      "skipped": "signal too weak — rollover on 15m (quality 3.5 < 5)"
-    },
-    {
-      "at": "2026-12-26T18:22:53.445Z",
-      "result": "HEALTH FAIL",
-      "skipped": "could not read open positions from Phemex — nothing was placed or protected this run"
-    },
-    {
-      "at": "2026-12-26T18:22:53.385Z",
-      "coin": "BTC",
-      "result": "FLIP UNPLACED",
-      "skipped": "a 1H flip order did not reach the venue (no spot product data for sBTCUSDT — refusing to guess the scales). The strategy's book has been rolled back to match the wallet — nothing was bought or sold. It will retry on the next run."
     }
   ],
   "cipher_fired": {},
   "cipher_heartbeat": {
-    "at": "2026-12-27T02:24:53.802Z",
+    "at": "2026-12-27T02:39:53.289Z",
     "scanned": 20,
     "candidates": 2,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 40550
+    "ms": 40382
   },
   "cipher_attempts": {},
   "cipher_shadow": {
@@ -12639,7 +12643,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1798125563562,
@@ -12660,7 +12665,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": 2.25,
+          "gtf": "30m"
         },
         {
           "at": 1798129162297,
@@ -17152,18 +17158,17 @@
       "history": [],
       "arms": {
         "taker": {
-          "sum": -370.78799999999865,
-          "n": 2815
+          "sum": -368.5799999999986,
+          "n": 2816
         },
         "maker": {
-          "sum": -616.3189999999947,
-          "n": 2815,
-          "filled": 2447,
+          "sum": -614.0939999999947,
+          "n": 2816,
+          "filled": 2448,
           "missed": 368
         }
       },
       "seen": [
-        "FIL1795970445726",
         "FIL1795997557398",
         "FIL1796041428096",
         "AAVE1795973148197",
@@ -17762,7 +17767,8 @@
         "ATOM1798012846551",
         "UNI1798213452946",
         "LINK1797725425425",
-        "AAVE1797755274765"
+        "AAVE1797755274765",
+        "ARB1798125562073"
       ],
       "graderRev": "2026-09-12-window-guard"
     },
@@ -47983,7 +47989,7 @@
       "baseBalance": null,
       "quoteBalance": null,
       "exec": "armed",
-      "checkedAt": 1798338292180
+      "checkedAt": 1798339191681
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
@@ -47994,10 +48000,10 @@
         "cash": 26720.654276275993,
         "trips": 3592,
         "sells": 3593,
-        "lastT": 1798338000000,
+        "lastT": 1798338900000,
         "startUnits": 1,
-        "unitsNow": 0.54287543,
-        "gainPct": -45.71,
+        "unitsNow": 0.54337773,
+        "gainPct": -45.66,
         "holding": false
       },
       "15m": {
@@ -48005,10 +48011,10 @@
         "cash": 52782.14537055983,
         "trips": 1254,
         "sells": 1255,
-        "lastT": 1798336800000,
+        "lastT": 1798337700000,
         "startUnits": 1,
-        "unitsNow": 1.07177309,
-        "gainPct": 7.18,
+        "unitsNow": 1.07297358,
+        "gainPct": 7.3,
         "holding": false
       },
       "30m": {
@@ -48016,10 +48022,10 @@
         "cash": 49430.967439834865,
         "trips": 653,
         "sells": 654,
-        "lastT": 1798335000000,
+        "lastT": 1798336800000,
         "startUnits": 1,
-        "unitsNow": 1.00293118,
-        "gainPct": 0.29,
+        "unitsNow": 1.00484968,
+        "gainPct": 0.48,
         "holding": false
       },
       "1H": {
@@ -65094,7 +65100,7 @@
     ]
   },
   "cipher_health": {
-    "at": "2026-12-27T02:24:53.788Z",
+    "at": "2026-12-27T02:39:53.273Z",
     "status": "FAIL",
     "mode": "armed",
     "positions": 0,
