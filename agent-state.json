@@ -1,6 +1,37 @@
 {
-  "cipher_cursor": 17,
+  "cipher_cursor": 14,
   "cipher_log": [
+    {
+      "at": "2027-01-01T10:05:25.506Z",
+      "result": "HEALTH FAIL",
+      "skipped": "could not read open positions from Phemex — nothing was placed or protected this run"
+    },
+    {
+      "at": "2027-01-01T10:05:25.422Z",
+      "coin": "BTC",
+      "result": "FLIP UNPLACED",
+      "skipped": "a 1H flip order did not reach the venue (no spot product data for sBTCUSDT — refusing to guess the scales). The strategy's book has been rolled back to match the wallet — nothing was bought or sold. It will retry on the next run."
+    },
+    {
+      "at": "2027-01-01T10:05:25.411Z",
+      "coin": "BTC",
+      "result": "FLIP BUY",
+      "skipped": "1H green dot — bought back with 555.95 USDT at 49505.0, 0.01121905 BTC. Spot order NOT built: no spot product data for sBTCUSDT — refusing to guess the scales"
+    },
+    {
+      "at": "2027-01-01T10:05:24.052Z",
+      "shadow": "insight_scan",
+      "result": "EVIDENCE",
+      "skipped": "stable insights now: breadth=few above 200D -0.18R over 268; btc-extension=btc <-10% of 200D -0.18R over 268; detector=rollover -0.263R over 154; quality=q6+ -0.345R over 61. Still advisory — nothing is filtered."
+    },
+    {
+      "at": "2027-01-01T10:05:02.502Z",
+      "coin": "OP",
+      "dir": "short",
+      "book": "fast",
+      "score": 6,
+      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
+    },
     {
       "at": "2027-01-01T09:50:24.883Z",
       "result": "HEALTH FAIL",
@@ -1942,80 +1973,22 @@
       "coin": "INJ",
       "dir": "short",
       "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2027-01-01T00:30:48.169Z",
-      "coin": "OP",
-      "dir": "short",
-      "book": "fast",
-      "score": 6,
-      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
-    },
-    {
-      "at": "2027-01-01T00:30:47.963Z",
-      "coin": "AVAX",
-      "dir": "long",
-      "book": "fast",
-      "score": 6,
-      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
-    },
-    {
-      "at": "2027-01-01T00:30:47.705Z",
-      "coin": "AAVE",
-      "dir": "long",
-      "book": "fast",
-      "score": 6,
-      "skipped": "REFUSED — cannot read open positions, so cannot check for an opposing leg"
-    },
-    {
-      "at": "2027-01-01T00:30:47.571Z",
-      "coin": "BCH",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 4H (quality 4.5 < 5)"
-    },
-    {
-      "at": "2027-01-01T00:30:47.294Z",
-      "coin": "TRX",
-      "dir": "short",
-      "skipped": "signal too weak — rollover on 1H (quality 4.0 < 5)"
     }
   ],
   "cipher_fired": {},
   "cipher_heartbeat": {
-    "at": "2027-01-01T09:50:24.894Z",
+    "at": "2027-01-01T10:05:25.516Z",
     "scanned": 20,
     "candidates": 1,
     "placed": 0,
     "mode": "armed",
     "via": "direct",
-    "ms": 27559
+    "ms": 27719
   },
   "cipher_attempts": {},
   "cipher_shadow": {
     "rank_vs_threshold": {
       "records": [
-        {
-          "at": 1797526185827,
-          "arm": "baseline",
-          "coin": "XRP",
-          "dir": "long",
-          "tf": "4H",
-          "entry": 0.7689,
-          "stop": 0.7429431570235467,
-          "target": 0.82730289669702,
-          "quality": 6.5,
-          "note": "divergence",
-          "reg": "bear",
-          "rs": 0.333,
-          "regDist": -36.5,
-          "breadth": 0,
-          "crowd": 0.08,
-          "gap": null,
-          "crowdBox": null,
-          "crowdSrc": null,
-          "R": -1,
-          "gtf": "1H"
-        },
         {
           "at": 1797526186199,
           "arm": "baseline",
@@ -14396,7 +14369,8 @@
           "gap": null,
           "crowdBox": null,
           "crowdSrc": null,
-          "R": null
+          "R": -1,
+          "gtf": "30m"
         },
         {
           "at": 1798736768974,
@@ -15143,6 +15117,27 @@
           "crowdBox": null,
           "crowdSrc": null,
           "R": null
+        },
+        {
+          "at": 1798797905462,
+          "arm": "variant",
+          "coin": "OP",
+          "dir": "short",
+          "tf": "4H",
+          "entry": 0.06432,
+          "stop": 0.0664883302454175,
+          "target": 0.05944125694781062,
+          "quality": 5.5,
+          "note": "divergence",
+          "reg": "bear",
+          "rs": 0.591,
+          "regDist": -27.5,
+          "breadth": 0,
+          "crowd": -1.44,
+          "gap": null,
+          "crowdBox": null,
+          "crowdSrc": null,
+          "R": null
         }
       ],
       "promoted": false,
@@ -15574,10 +15569,9 @@
       "history": [],
       "arms": {
         "bars20": {
-          "sum": -157.37878831833675,
-          "n": 3011,
+          "sum": -158.37878831833675,
+          "n": 3012,
           "seen": [
-            "OP1796505118619",
             "UNI1796512322500",
             "BCH1796501519462",
             "BCH1796508724722",
@@ -16176,14 +16170,14 @@
             "ADA1798715628705",
             "ATOM1798715629803",
             "BCH1798708429306",
-            "BCH1798712029175"
+            "BCH1798712029175",
+            "DOT1798736768150"
           ]
         },
         "bars40": {
-          "sum": -347.8164262334485,
-          "n": 2958,
+          "sum": -348.8164262334485,
+          "n": 2959,
           "seen": [
-            "BCH1796512322891",
             "UNI1796498820812",
             "NEAR1796498819882",
             "APT1796496120500",
@@ -16782,14 +16776,14 @@
             "NEAR1798754449265",
             "NEAR1798758950117",
             "NEAR1798762550423",
-            "NEAR1798767051405"
+            "NEAR1798767051405",
+            "DOT1798736768150"
           ]
         },
         "bars60": {
-          "sum": -309.8315598893963,
-          "n": 2953,
+          "sum": -310.8315598893963,
+          "n": 2954,
           "seen": [
-            "OP1796505118619",
             "UNI1796512322500",
             "BCH1796501519462",
             "BCH1796508724722",
@@ -17388,7 +17382,8 @@
             "NEAR1798754449265",
             "NEAR1798758950117",
             "NEAR1798762550423",
-            "NEAR1798767051405"
+            "NEAR1798767051405",
+            "DOT1798736768150"
           ]
         }
       },
@@ -17400,18 +17395,17 @@
       "history": [],
       "arms": {
         "taker": {
-          "sum": -406.6269999999986,
-          "n": 2939
+          "sum": -407.67599999999857,
+          "n": 2940
         },
         "maker": {
-          "sum": -645.064999999994,
-          "n": 2939,
-          "filled": 2557,
+          "sum": -646.092999999994,
+          "n": 2940,
+          "filled": 2558,
           "missed": 382
         }
       },
       "seen": [
-        "UNI1796498820812",
         "BCH1796501519462",
         "BCH1796512322891",
         "APT1796544923904",
@@ -18010,7 +18004,8 @@
         "NEAR1798754449265",
         "NEAR1798758950117",
         "NEAR1798762550423",
-        "NEAR1798767051405"
+        "NEAR1798767051405",
+        "DOT1798736768150"
       ],
       "graderRev": "2026-09-12-window-guard"
     },
@@ -42627,9 +42622,55 @@
               "stable": true
             }
           ]
+        },
+        {
+          "at": 1798797924052,
+          "changed": "evidence",
+          "stable": [
+            {
+              "feature": "breadth",
+              "bucket": "few above 200D",
+              "n": 268,
+              "spanH": 344.7,
+              "meanR": -0.18,
+              "firstHalf": -0.026,
+              "secondHalf": -0.333,
+              "stable": true
+            },
+            {
+              "feature": "btc-extension",
+              "bucket": "btc <-10% of 200D",
+              "n": 268,
+              "spanH": 344.7,
+              "meanR": -0.18,
+              "firstHalf": -0.026,
+              "secondHalf": -0.333,
+              "stable": true
+            },
+            {
+              "feature": "detector",
+              "bucket": "rollover",
+              "n": 154,
+              "spanH": 323.9,
+              "meanR": -0.263,
+              "firstHalf": -0.272,
+              "secondHalf": -0.254,
+              "stable": true
+            },
+            {
+              "feature": "quality",
+              "bucket": "q6+",
+              "n": 61,
+              "spanH": 338.3,
+              "meanR": -0.345,
+              "firstHalf": -0.402,
+              "secondHalf": -0.289,
+              "stable": true
+            }
+          ]
         }
       ],
-      "lastVerdict": "breadth=few above 200D:-,btc-extension=btc <-10% of 200D:-,detector=rollover:-,quality=q6+:-,timeframe=4H:-"
+      "lastVerdict": "breadth=few above 200D:-,btc-extension=btc <-10% of 200D:-,detector=rollover:-,quality=q6+:-"
     },
     "brain_autopsy": {
       "records": [],
@@ -49040,7 +49081,7 @@
       "baseBalance": null,
       "quoteBalance": null,
       "exec": "armed",
-      "checkedAt": 1798797023626
+      "checkedAt": 1798797924290
     },
     "seededReal": true,
     "seededAt": "2026-08-19T13:59:51.035Z",
@@ -49051,7 +49092,7 @@
         "cash": 0,
         "trips": 3741,
         "sells": 3741,
-        "lastT": 1798797000000,
+        "lastT": 1798797900000,
         "startUnits": 1,
         "unitsNow": 0.50212072,
         "gainPct": -49.79,
@@ -49062,7 +49103,7 @@
         "cash": 0,
         "trips": 1306,
         "sells": 1306,
-        "lastT": 1798795800000,
+        "lastT": 1798796700000,
         "startUnits": 1,
         "unitsNow": 1.03493876,
         "gainPct": 3.49,
@@ -49073,7 +49114,7 @@
         "cash": 0,
         "trips": 681,
         "sells": 681,
-        "lastT": 1798794000000,
+        "lastT": 1798795800000,
         "startUnits": 1,
         "unitsNow": 1.00173157,
         "gainPct": 0.17,
@@ -49084,7 +49125,7 @@
         "cash": 0,
         "trips": 348,
         "sells": 348,
-        "lastT": 1798790400000,
+        "lastT": 1798794000000,
         "startUnits": 1,
         "unitsNow": 1.34992737,
         "gainPct": 34.99,
@@ -49095,7 +49136,7 @@
         "cash": 0,
         "trips": 129,
         "sells": 129,
-        "lastT": 1798790400000,
+        "lastT": 1798797600000,
         "startUnits": 1,
         "unitsNow": 1.12633413,
         "gainPct": 12.63,
@@ -49106,10 +49147,10 @@
         "cash": 65276.059024568334,
         "trips": 114,
         "sells": 115,
-        "lastT": 1798776000000,
+        "lastT": 1798779600000,
         "startUnits": 1,
-        "unitsNow": 1.32148472,
-        "gainPct": 32.15,
+        "unitsNow": 1.3208002,
+        "gainPct": 32.08,
         "holding": false
       },
       "4H": {
@@ -49141,9 +49182,9 @@
       "armedAt": "2026-12-10T22:24:12.226Z",
       "units": 0,
       "cash": 555.9549985099193,
-      "unitsNow": 0.01125602,
+      "unitsNow": 0.01123028,
       "startUnits": 0.011738096765004112,
-      "gainPct": -4.11,
+      "gainPct": -4.33,
       "holding": false,
       "trips": 0,
       "sells": 0
@@ -49204,8 +49245,8 @@
     "startedAt": "2026-12-10T22:24:12.226Z",
     "armedAt": "2026-12-10T22:24:12.226Z",
     "want": false,
-    "unitsNow": 0.01125602,
-    "gainPct": -4.11,
+    "unitsNow": 0.01123028,
+    "gainPct": -4.33,
     "holding": false
   },
   "cipher_unprotected": [],
@@ -66151,17 +66192,16 @@
     ]
   },
   "cipher_health": {
-    "at": "2027-01-01T09:50:24.874Z",
+    "at": "2027-01-01T10:05:25.496Z",
     "status": "FAIL",
     "mode": "armed",
     "positions": 0,
     "stops": 0,
     "targets": 0,
     "operatorLegs": 0,
-    "gapMin": 183,
+    "gapMin": 15,
     "problems": [
-      "could not read open positions from Phemex — nothing was placed or protected this run",
-      "183 min since the previous run (expected ≤ 45)"
+      "could not read open positions from Phemex — nothing was placed or protected this run"
     ]
   },
   "cipher_fill_pending": [],
